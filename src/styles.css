@@ -45,6 +45,19 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .site-header nav a { text-decoration: none; font-weight: 500; padding-block: .3rem; }
 .site-header nav a:hover, .site-header nav a[aria-current] { box-shadow: 0 .16em 0 var(--sun); }
 
+.site-header nav { margin-left: auto; }
+.site-header .lang-switch { gap: 0; font-size: .9rem; border: 1.5px solid var(--mist); border-radius: 999px; padding: .15rem; }
+.lang-switch a { display: block; text-decoration: none; font-weight: 600; padding: .2rem .65rem; border-radius: 999px; color: var(--lake-soft); }
+.lang-switch a:hover { color: var(--lake); }
+.lang-switch a[aria-current] { background: var(--lake); color: var(--paper); }
+@media (max-width: 47.99rem) {
+  .site-header { gap: .6rem .5rem; }
+  .brand { font-size: 1.02rem; gap: .45rem; }
+  .site-header .lang-switch { order: 2; margin-left: auto; font-size: .8rem; }
+  .lang-switch a { padding: .2rem .5rem; }
+  .site-header nav { order: 3; flex-basis: 100%; margin-left: 0; }
+}
+
 /* buttons */
 .btn { display: inline-block; padding: .62rem 1.15rem; border: 2px solid currentColor; border-radius: 999px; font-weight: 600; font-size: 1rem; text-decoration: none; background: none; color: inherit; cursor: pointer; font-family: inherit; line-height: 1.2; }
 .btn:hover { background: var(--lake); color: var(--paper); border-color: var(--lake); }

@@ -80,7 +80,8 @@
       "factsUpcoming": "{title} is {article} {type} by {artist} with {n} {trackWord}, running {length}. It will be released on {date}.",
       "soon": "Available on Spotify, Apple Music, Deezer and YouTube Music from {date}. The links will appear here on release day.",
       "pending": "The links to the streaming services will appear here shortly.",
-      "lyricsNote": "Select a song title to read its lyrics in French, English and Chinese."
+      "lyricsNote": "Select a song title to read its lyrics in French, English and Chinese.",
+      "toLyrics": "Track list and lyrics"
     },
     "videos": {
       "title": "Videos",
@@ -90,7 +91,7 @@
       "title": "About the studio",
       "intro": "GSW Music Studio is run by Shengwen Gao from his home in Switzerland.",
       "body": [
-        "The studio began in December 2024 with French songs for Shengwen's daughter Hélène, among them a set of Christmas songs. Those first recordings are being remastered and will come out again as new albums.",
+        "The studio began in December 2024 with French songs for Shengwen's daughter Hélène, among them a set of Christmas songs. Those Christmas songs were recorded again, with revised lyrics, for the album Où es-tu, Papa Noël ? (December 2026).",
         "The songs kept coming. Her holidays became the album La Petite Voyageuse. Her stories became short musicals on YouTube, sung in French and English with Chinese titles and subtitles.",
         "The Gentle Memories is the other half of the studio: instrumental albums for adults, each built around one place, from Lake Como to the terraces of Fribourg.",
         "Shengwen writes the lyrics, stories and musical direction himself and produces the recordings and artwork with AI music and image tools. Releases are distributed to streaming services through DistroKid."
@@ -139,6 +140,10 @@
         [
           "Where can I listen?",
           "All releases are on Spotify, Apple Music, Deezer, YouTube Music and the other major streaming services. Videos are on the YouTube channels Hélène & Papa Music TV, The Gentle Memories and Lao Gao's Music World."
+        ],
+        [
+          "Where can I read the lyrics?",
+          "Song lyrics are on this site, in the original French with English and Chinese translations. Open an album on the Music page and select a song title. The first album with lyrics pages is Où es-tu, Papa Noël ?."
         ],
         [
           "Is the music made with AI?",
@@ -221,7 +226,9 @@
       "language": "Language",
       "french": "French",
       "writer": "Words and music"
-    }
+    },
+    "langShort": "EN",
+    "langLabel": "Language"
   },
   "fr": {
     "langName": "Français",
@@ -304,7 +311,8 @@
       "factsUpcoming": "{title} est un {type} de {artist} qui compte {n} {trackWord} pour une durée de {length}. Il sortira le {date}.",
       "soon": "Disponible sur Spotify, Apple Music, Deezer et YouTube Music à partir du {date}. Les liens apparaîtront ici le jour de la sortie.",
       "pending": "Les liens vers les plateformes d’écoute apparaîtront ici très bientôt.",
-      "lyricsNote": "Choisissez un titre pour lire ses paroles en français, en anglais et en chinois."
+      "lyricsNote": "Choisissez un titre pour lire ses paroles en français, en anglais et en chinois.",
+      "toLyrics": "Titres et paroles"
     },
     "videos": {
       "title": "Vidéos",
@@ -314,7 +322,7 @@
       "title": "À propos du studio",
       "intro": "GSW Music Studio est animé par Shengwen Gao, depuis sa maison en Suisse.",
       "body": [
-        "Le studio a commencé en décembre 2024 avec des chansons en français pour Hélène, la fille de Shengwen, dont une série de chansons de Noël. Ces premiers enregistrements sont en cours de remasterisation et ressortiront sous forme de nouveaux albums.",
+        "Le studio a commencé en décembre 2024 avec des chansons en français pour Hélène, la fille de Shengwen, dont une série de chansons de Noël. Ces chansons de Noël ont été réenregistrées, avec des paroles retouchées, pour l’album Où es-tu, Papa Noël ? (décembre 2026).",
         "Les chansons ont continué d'arriver. Ses vacances sont devenues l'album La Petite Voyageuse. Ses histoires sont devenues de courtes comédies musicales sur YouTube, chantées en français et en anglais, avec des titres et des sous-titres en chinois.",
         "The Gentle Memories est l'autre moitié du studio : des albums instrumentaux pour les adultes, chacun construit autour d'un lieu, du lac de Côme aux terrasses de Fribourg.",
         "Shengwen écrit lui-même les paroles, les histoires et la direction musicale, et produit les enregistrements et les visuels avec des outils d'IA. Les sorties sont distribuées sur les plateformes par DistroKid."
@@ -363,6 +371,10 @@
         [
           "Où écouter ?",
           "Toutes les sorties sont sur Spotify, Apple Music, Deezer, YouTube Music et les autres grandes plateformes. Les vidéos sont sur les chaînes YouTube Hélène & Papa Music TV, The Gentle Memories et Lao Gao's Music World."
+        ],
+        [
+          "Où lire les paroles ?",
+          "Les paroles des chansons sont sur ce site, en français, avec une traduction en anglais et en chinois. Ouvrez un album depuis la page Musique et choisissez un titre. Le premier album accompagné de ses paroles est Où es-tu, Papa Noël ?."
         ],
         [
           "La musique est-elle faite avec l'IA ?",
@@ -445,7 +457,9 @@
       "language": "Langue",
       "french": "Français",
       "writer": "Paroles et musique"
-    }
+    },
+    "langShort": "FR",
+    "langLabel": "Langue"
   },
   "zh": {
     "langName": "中文",
@@ -528,7 +542,8 @@
       "factsUpcoming": "《{title}》是 {artist} 的{type}，共 {n} 首，全长 {length}，将于 {date} 发行。",
       "soon": "{date} 起可在 Spotify、Apple Music、Deezer 和 YouTube Music 收听。发行当天，这里会出现各平台的链接。",
       "pending": "各平台的链接很快会出现在这里。",
-      "lyricsNote": "点击歌名可以看这首歌的法语歌词，以及英文和中文翻译。"
+      "lyricsNote": "点击歌名可以看这首歌的法语歌词，以及英文和中文翻译。",
+      "toLyrics": "曲目和歌词"
     },
     "videos": {
       "title": "视频",
@@ -538,7 +553,7 @@
       "title": "关于工作室",
       "intro": "GSW Music Studio 由 Shengwen Gao 在瑞士的家中经营。",
       "body": [
-        "工作室始于 2024 年 12 月，最早的作品是写给女儿 Hélène 的法语歌，其中有一组圣诞歌曲。这些早期录音正在重新制作母带，之后会以新专辑的形式再次发行。",
+        "工作室始于 2024 年 12 月，最早的作品是写给女儿 Hélène 的法语歌，其中有一组圣诞歌曲。这组圣诞歌后来重新录制，歌词也做了修订，收在专辑《Où es-tu, Papa Noël ?》里（2026 年 12 月）。",
         "歌越写越多。她的假期成了专辑《La Petite Voyageuse》；她的故事成了 YouTube 上的迷你音乐剧，用法语和英语演唱，配有中文标题和字幕。",
         "The Gentle Memories 是工作室的另一半：写给大人的器乐专辑，每一张都围绕一个地方，从科莫湖到弗里堡的露台。",
         "歌词、故事和音乐方向由 Shengwen 本人创作，录音和视觉部分借助 AI 音乐与图像工具制作。作品通过 DistroKid 发行到各大流媒体平台。"
@@ -587,6 +602,10 @@
         [
           "在哪里可以听到？",
           "所有作品都已上线 Spotify、Apple Music、Deezer、YouTube Music 等主流平台。视频在 YouTube 频道 Hélène & Papa Music TV、The Gentle Memories 和 Lao Gao's Music World。"
+        ],
+        [
+          "在哪里可以看歌词？",
+          "歌词就在本站：法语原文，附英文和中文翻译。在“音乐”页面打开一张专辑，点歌名即可。第一张带歌词页的专辑是《Où es-tu, Papa Noël ?》。"
         ],
         [
           "这些音乐是用 AI 做的吗？",
@@ -669,6 +688,8 @@
       "language": "语言",
       "french": "法语",
       "writer": "词曲"
-    }
+    },
+    "langShort": "中文",
+    "langLabel": "语言"
   }
 }

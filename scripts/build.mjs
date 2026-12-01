@@ -89,7 +89,7 @@ const sleeve = (r, lang, { size = 320, lazy = true, h = 'h3' } = {}) => {
   return `<a class="sleeve" href="${url(lang, `/music/${r.slug}/`)}">
   <img src="${cover(r)}" alt="" width="${size}" height="${size}"${lazy ? ' loading="lazy"' : ''}>
   <${h} class="sleeve-title">${e(r.title)}</${h}>
-  <p class="sleeve-meta">${e(t.types[r.type])}, ${r.date.slice(0, 4)}</p>
+  <p class="sleeve-meta">${isUpcoming(r) ? `${e(t.upcoming)}, <time datetime="${r.date}">${fmtDate(r.date, lang)}</time>` : `${e(t.types[r.type])}, ${r.date.slice(0, 4)}`}</p>
 </a>`;
 };
 const videoCard = (v, lang) => `<li class="video">
@@ -140,6 +140,7 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${HTML_LANG[l]}" href="${SIT
 <header class="site-header">
   <a class="brand" href="${url(lang, '/')}"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="currentColor"/><circle cx="16" cy="16" r="6.5" fill="var(--sun)"/><circle cx="16" cy="16" r="1.6" fill="currentColor"/></svg><span>${e(cfg.name)}</span></a>
   <nav aria-label="Main"><ul>${nav}</ul></nav>
+  <ul class="lang-switch" aria-label="${e(t.langLabel)}">${LANGS.map((l) => `<li><a href="${url(l, pathname)}" lang="${HTML_LANG[l]}" hreflang="${HTML_LANG[l]}" title="${T[l].langName}"${l === lang ? ' aria-current="true"' : ''}>${T[l].langShort}</a></li>`).join('')}</ul>
 </header>
 <main id="main">
 ${body}
@@ -199,7 +200,7 @@ for (const lang of LANGS) {
   // Home
   {
     const latest = releases[0];
-    const fan = releases.slice(0, 5);
+    const fan = [1, 3, 0, 4, 2].map((i) => releases[i]).filter(Boolean);
     const worldBlocks = WORLDS.map((w) => {
       const ch = channelOf(w);
       return `<section class="world world-${w}" aria-labelledby="w-${w}">
@@ -234,6 +235,7 @@ for (const lang of LANGS) {
       <h2><a href="${url(lang, `/music/${latest.slug}/`)}">${e(latest.title)}</a></h2>
       <p>${e(blurbs[latest.slug]?.[lang] || '')}</p>
       ${listenList(latest, lang)}
+      ${lyrics[latest.slug] ? `<p class="actions"><a class="btn btn-solid" href="${url(lang, `/music/${latest.slug}/`)}">${e(t.release.toLyrics)}</a></p>` : ''}
     </div>
   </div>
 </section>
@@ -512,6 +514,8 @@ ${cfg.channels.map((c) => `- [${c.name}](${ytUrl(c)}): ${tw(c.world).kind}`).joi
 ## Questions and answers
 ${T.en.about.faq.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
 `);
-await fs.writeFile(path.join(dist, '404.html'), page({ lang: 'en', pathname: '/404/', title: 'Page not found', description: 'This page does not exist.', body: `<div class="wrap prose-page"><header class="page-head"><h1>This page doesn't exist</h1><p class="lede">The link may be old. <a href="/music/">Browse all the music</a> or <a href="/">go to the home page</a>.</p></header></div>` }));
+await fs.writeFile(path.join(dist, '404.html'), page({ lang: 'en', pathname: '/404/', title: 'Page not found', description: 'This page does not exist.', body: `<div class="wrap prose-page"><header class="page-head"><h1>This page doesn't exist</h1><p class="lede">The link may be old. <a href="/music/">Browse all the music</a> or <a href="/">go to the home page</a>.</p></header></div>` })
+  // the language links on the "not found" page go to each language's home page
+  .replaceAll('/fr/404/"', '/fr/"').replaceAll('/zh/404/"', '/zh/"').replaceAll('href="/404/"', 'href="/"'));
 
 console.log(`Built ${out.length} pages for ${releases.length} releases and ${videos.length} videos into dist/`);
