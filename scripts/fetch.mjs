@@ -1,0 +1,136 @@
+// Pulls the latest releases (Apple Music, Deezer, Spotify) and videos (YouTube)
+// into data/. No API keys needed. If a source is down, the previous data is kept.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+
+const root = path.resolve(import.meta.dirname, '..');
+const readJson = async (p, fallback) => {
+  try { return JSON.parse(await fs.readFile(path.join(root, p), 'utf8')); } catch { return fallback; }
+};
+const cfg = await readJson('site.config.json');
+const prevReleases = await readJson('data/releases.json', []);
+const prevVideos = await readJson('data/videos.json', []);
+await fs.mkdir(path.join(root, 'data/covers'), { recursive: true });
+
+const UA = { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' };
+const get = async (url) => {
+  const r = await fetch(url, { headers: UA });
+  if (!r.ok) throw new Error(`${r.status} ${url}`);
+  return r;
+};
+const norm = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+const slugify = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const warn = (m) => console.warn('  ! ' + m);
+
+const releases = new Map(prevReleases.map((r) => [r.slug, r]));
+const upsert = (rel) => {
+  const old = releases.get(rel.slug) || {};
+  releases.set(rel.slug, { ...old, ...rel, links: { ...old.links, ...rel.links } });
+};
+const guessWorld = (genre, artist) =>
+  /child|kinder|enfant/i.test(genre || '') ? 'helene' : artist.defaultWorld;
+const typeOf = (rawTitle, n) => (/ - Single$/.test(rawTitle) || n === 1 ? 'single' : / - EP$/.test(rawTitle) || n <= 6 ? 'ep' : 'album');
+
+// ---------- Apple Music (iTunes lookup) ----------
+for (const artist of cfg.artists) {
+  if (!artist.appleId) continue;
+  try {
+    const list = await (await get(`https://itunes.apple.com/lookup?id=${artist.appleId}&entity=album&limit=200&country=us`)).json();
+    for (const a of list.results.filter((x) => x.wrapperType === 'collection')) {
+      const title = a.collectionName.replace(/ - (Single|EP)$/, '');
+      const slug = slugify(title) || `release-${a.collectionId}`;
+      const detail = await (await get(`https://itunes.apple.com/lookup?id=${a.collectionId}&entity=song&country=us`)).json();
+      const tracks = detail.results
+        .filter((x) => x.wrapperType === 'track')
+        .sort((x, y) => x.discNumber - y.discNumber || x.trackNumber - y.trackNumber)
+        .map((t, i) => ({ n: i + 1, title: t.trackName, ms: t.trackTimeMillis, preview: t.previewUrl || null }));
+      upsert({
+        slug, title, artist: artist.name, type: typeOf(a.collectionName, a.trackCount),
+        date: a.releaseDate.slice(0, 10), genre: a.primaryGenreName, copyright: a.copyright || null,
+        world: releases.get(slug)?.world || guessWorld(a.primaryGenreName, artist),
+        tracks, coverSrc: a.artworkUrl100.replace('100x100bb', '600x600bb'),
+        links: { apple: a.collectionViewUrl.replace(/\?.*$/, ''), spotifyArtist: `https://open.spotify.com/artist/${artist.spotifyId}` },
+      });
+    }
+    console.log(`Apple Music: ${artist.name} ok`);
+  } catch (e) { warn(`Apple Music lookup failed for ${artist.name}: ${e.message}`); }
+}
+
+// ---------- Spotify (public embed data) ----------
+const spotifyAlbum = async (id) => {
+  const html = await (await get(`https://open.spotify.com/embed/album/${id}`)).text();
+  const m = html.match(/<script id="__NEXT_DATA__" type="application\/json">(.*?)<\/script>/s);
+  return JSON.parse(m[1]).props.pageProps.state.data.entity;
+};
+for (const s of cfg.spotifyOnly || []) {
+  try {
+    const e = await spotifyAlbum(s.id);
+    const title = s.title || e.name;
+    const slug = s.slug || slugify(title) || `release-${s.id}`;
+    const tracks = (e.trackList || []).map((t, i) => ({ n: i + 1, title: t.title, ms: t.duration, preview: null }));
+    const img = (e.visualIdentity?.image || []).sort((a, b) => b.maxWidth - a.maxWidth)[0];
+    const old = releases.get(slug) || {};
+    upsert({
+      slug, title, artist: s.artist, type: typeOf('', tracks.length), date: s.date, genre: old.genre || null,
+      world: s.world, tracks: old.tracks?.some((t) => t.preview) ? old.tracks : tracks,
+      coverSrc: old.coverSrc || img?.url, links: { spotify: `https://open.spotify.com/album/${s.id}` },
+    });
+  } catch (e) { warn(`Spotify album ${s.id} failed: ${e.message}`); }
+}
+for (const [slug, id] of Object.entries(cfg.spotifyAlbums || {})) {
+  if (releases.has(slug)) upsert({ slug, links: { spotify: `https://open.spotify.com/album/${id}` } });
+}
+console.log('Spotify ok');
+
+// ---------- Deezer ----------
+try {
+  const dz = [];
+  for (const artist of cfg.artists) {
+    if (!artist.deezerId) continue;
+    const d = await (await get(`https://api.deezer.com/artist/${artist.deezerId}/albums?limit=100`)).json();
+    dz.push(...(d.data || []));
+  }
+  for (const r of releases.values()) {
+    const hit = dz.find((d) => norm(d.title) === norm(r.title));
+    if (hit) upsert({ slug: r.slug, links: { deezer: hit.link } });
+  }
+  console.log('Deezer ok');
+} catch (e) { warn(`Deezer failed: ${e.message}`); }
+
+// ---------- Covers ----------
+for (const r of releases.values()) {
+  const file = path.join(root, 'data/covers', `${r.slug}.jpg`);
+  try { await fs.access(file); } catch {
+    if (!r.coverSrc) continue;
+    try { await fs.writeFile(file, Buffer.from(await (await get(r.coverSrc)).arrayBuffer())); }
+    catch (e) { warn(`cover for ${r.slug} failed: ${e.message}`); }
+  }
+}
+
+const outReleases = [...releases.values()].sort((a, b) => b.date.localeCompare(a.date));
+await fs.writeFile(path.join(root, 'data/releases.json'), JSON.stringify(outReleases, null, 2));
+
+// ---------- YouTube (channel RSS) ----------
+const videos = new Map(prevVideos.map((v) => [v.id, v]));
+const unxml = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+for (const ch of cfg.channels) {
+  try {
+    const xml = await (await get(`https://www.youtube.com/feeds/videos.xml?channel_id=${ch.id}`)).text();
+    for (const entry of xml.split('<entry>').slice(1)) {
+      const pick = (re) => unxml((entry.match(re) || [])[1] || '');
+      const id = pick(/<yt:videoId>(.*?)<\/yt:videoId>/);
+      if (!id) continue;
+      videos.set(id, {
+        id, channel: ch.handle, world: ch.world,
+        title: pick(/<title>(.*?)<\/title>/s).trim(),
+        published: pick(/<published>(.*?)<\/published>/),
+        description: pick(/<media:description>(.*?)<\/media:description>/s).trim().slice(0, 400),
+      });
+    }
+    console.log(`YouTube: ${ch.name} ok`);
+  } catch (e) { warn(`YouTube feed failed for ${ch.name}: ${e.message}`); }
+}
+const outVideos = [...videos.values()].sort((a, b) => b.published.localeCompare(a.published));
+await fs.writeFile(path.join(root, 'data/videos.json'), JSON.stringify(outVideos, null, 2));
+
+console.log(`\n${outReleases.length} releases, ${outVideos.length} videos saved to data/`);

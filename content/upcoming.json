@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "ou-es-tu-papa-noel",
+    "title": "Où es-tu, Papa Noël ?",
+    "artist": "Helene & Papa",
+    "type": "album",
+    "date": "2026-12-11",
+    "genre": "Children's Music",
+    "world": "helene",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Je décore mon sapin",
+        "ms": 193200,
+        "preview": null
+      },
+      {
+        "n": 2,
+        "title": "La première neige",
+        "ms": 184800,
+        "preview": null
+      },
+      {
+        "n": 3,
+        "title": "Le calendrier de l’Avent",
+        "ms": 224880,
+        "preview": null
+      },
+      {
+        "n": 4,
+        "title": "Cher Saint Nicolas",
+        "ms": 128000,
+        "preview": null
+      },
+      {
+        "n": 5,
+        "title": "Colmar sous son manteau blanc",
+        "ms": 181920,
+        "preview": null
+      },
+      {
+        "n": 6,
+        "title": "Les lutins farceurs",
+        "ms": 135000,
+        "preview": null
+      },
+      {
+        "n": 7,
+        "title": "Le marché de Noël de Colmar",
+        "ms": 172400,
+        "preview": null
+      },
+      {
+        "n": 8,
+        "title": "Notre sapin aux mille feux",
+        "ms": 146920,
+        "preview": null
+      },
+      {
+        "n": 9,
+        "title": "Colmar, un air de Noël",
+        "ms": 123560,
+        "preview": null
+      },
+      {
+        "n": 10,
+        "title": "J’attends le Papa Noël",
+        "ms": 162000,
+        "preview": null
+      },
+      {
+        "n": 11,
+        "title": "Où es-tu, Papa Noël ?",
+        "ms": 214760,
+        "preview": null
+      }
+    ],
+    "links": {}
+  }
+]

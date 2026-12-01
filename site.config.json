@@ -1,0 +1,80 @@
+{
+  "siteUrl": "https://gswmusicstudio.com",
+  "name": "GSW Music Studio",
+  "founder": "Shengwen Gao",
+  "email": "contact@gswmusicstudio.com",
+  "address": {
+    "country": "CH"
+  },
+  "artists": [
+    {
+      "name": "GSW Music Studio",
+      "alsoKnownAs": [],
+      "appleId": "1875521085",
+      "deezerId": "371989771",
+      "spotifyId": "2ayKROG0rxcj857bwVVe2i",
+      "defaultWorld": "gentle"
+    },
+    {
+      "name": "Helene & Papa",
+      "alsoKnownAs": [],
+      "appleId": "1885277779",
+      "deezerId": "379544321",
+      "spotifyId": "7dPTlqhYKT0icasypC2Pnx",
+      "defaultWorld": "helene"
+    },
+    {
+      "name": "Shengwen GAO",
+      "alsoKnownAs": [],
+      "appleId": null,
+      "deezerId": null,
+      "spotifyId": "737sR4bqL9zLDIijErjiG0",
+      "defaultWorld": "songbook"
+    }
+  ],
+  "spotifyAlbums": {
+    "la-petite-voyageuse": "6dvvukupIAwk6eOxBFS8UC",
+    "after-ski-italia-vintage-italian-disco": "0wwoqxSlDb6GBJGv4mEK32",
+    "un-jour-en-suisse-a-day-in-switzerland-kids-bossa-nova-vol-1": "2dUR9OB0TJMgs9tcX27MxY",
+    "once-upon-a-time-at-lake-maggiore": "2efr51EAtgfEL54vSmw9YJ",
+    "swiss-alpine-terrace-lounge-vol-1-holidays-in-fribourg": "6kTyyurRgodiaLk5VFxIU6",
+    "once-upon-a-time-at-lake-como": "6fvItDsKNgDfdF2RboPGQR"
+  },
+  "spotifyOnly": [
+    {
+      "id": "4atdGzTSoxQBRIxrBhmOlj",
+      "slug": "xiangwang-guangming-de-ren",
+      "artist": "Shengwen GAO",
+      "date": "2026-02-08",
+      "world": "songbook"
+    }
+  ],
+  "channels": [
+    {
+      "id": "UCxS5sRB3SZFMEfE5zPf7tiw",
+      "handle": "HelenemusicTV",
+      "name": "Hélène & Papa Music TV",
+      "world": "helene"
+    },
+    {
+      "id": "UCz9QgVMJgLgljX3FVc3axPA",
+      "handle": "TheGentleMemories",
+      "name": "The Gentle Memories",
+      "world": "gentle"
+    },
+    {
+      "id": "UCna7CZnrBeVENxpxCMGE8bg",
+      "handle": "LaogaoMusicWorld",
+      "name": "Lao Gao's Music World",
+      "world": "songbook"
+    }
+  ],
+  "hiddenVideos": [
+    "rHsU_7i8G9E"
+  ],
+  "worldArtist": {
+    "helene": "Helene & Papa",
+    "gentle": "GSW Music Studio",
+    "songbook": "Shengwen GAO"
+  }
+}

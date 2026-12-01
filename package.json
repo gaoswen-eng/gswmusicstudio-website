@@ -1,0 +1,11 @@
+{
+  "name": "gsw-music-studio-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "update": "node scripts/fetch.mjs && node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs"
+  }
+}

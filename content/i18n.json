@@ -1,0 +1,674 @@
+{
+  "en": {
+    "langName": "English",
+    "nav": {
+      "music": "Music",
+      "videos": "Videos",
+      "about": "About",
+      "licensing": "Licensing",
+      "contact": "Contact"
+    },
+    "tagline": "An independent family music studio in Switzerland",
+    "metaDescription": "GSW Music Studio is an independent music studio in Switzerland. French children's songs for Hélène, European lounge music as The Gentle Memories, and songs in French and Chinese.",
+    "hero": {
+      "title": "Songs for a little girl, and music for long European afternoons.",
+      "lede": "GSW Music Studio is one father's home studio in Switzerland. It publishes French children's songs written for his daughter Hélène, and lounge albums about lakes, terraces and winters in Europe.",
+      "ctaMusic": "Browse all the music",
+      "ctaVideos": "Watch the videos"
+    },
+    "latest": "Latest release",
+    "listen": "Listen to {title}",
+    "listenOn": "Listen on",
+    "allReleases": "All releases",
+    "worldsTitle": "Three names, three kinds of music",
+    "worlds": {
+      "helene": {
+        "name": "Hélène & Papa",
+        "kind": "Children's songs and mini musicals",
+        "text": "Songs in French, English and Chinese about one real child's life: her holidays, her Christmas, her unicorn and her Minecraft dreams. Made for families who are raising children between languages."
+      },
+      "gentle": {
+        "name": "The Gentle Memories",
+        "kind": "Background music for cafés, terraces and evenings",
+        "text": "Instrumental albums for cafés, terraces and quiet evenings, each one set in a real place: Lake Como, Lake Maggiore, Fribourg, an Italian ski resort after dark."
+      },
+      "songbook": {
+        "name": "Shengwen GAO",
+        "kind": "Songs in Chinese, French and other languages",
+        "text": "Songs with stories, for grown-ups, in Chinese, French and other languages: songs about home, parents, love and war. The videos are on the channel Lao Gao's Music World."
+      }
+    },
+    "channel": "YouTube channel",
+    "subscribe": "Subscribe on YouTube",
+    "latestVideos": "New on YouTube",
+    "allVideos": "All videos",
+    "play": "Play video: {title}",
+    "music": {
+      "title": "Music",
+      "intro": "Every album and single released by GSW Music Studio, newest first within each series. The list updates itself when a new release reaches the streaming services.",
+      "discography": "Full discography",
+      "col": {
+        "title": "Title",
+        "type": "Type",
+        "released": "Released",
+        "tracks": "Tracks",
+        "series": "Series"
+      }
+    },
+    "types": {
+      "album": "Album",
+      "ep": "EP",
+      "single": "Single"
+    },
+    "release": {
+      "facts": "{title} is {article} {type} by {artist} with {n} {trackWord}, running {length}. It was released on {date}.",
+      "articleAlbum": "an",
+      "articleOther": "a",
+      "track": "track",
+      "tracks": "tracks",
+      "tracklist": "Track list",
+      "preview": "Play a 30-second preview of {title}",
+      "previewNote": "Previews are 30 seconds long and come from Apple Music.",
+      "artist": "Artist",
+      "released": "Released",
+      "length": "Length",
+      "genre": "Genre",
+      "series": "Series",
+      "more": "More from {world}",
+      "spotifyLoad": "Load the Spotify player",
+      "spotifyNote": "Loading the player connects your browser to Spotify.",
+      "factsUpcoming": "{title} is {article} {type} by {artist} with {n} {trackWord}, running {length}. It will be released on {date}.",
+      "soon": "Available on Spotify, Apple Music, Deezer and YouTube Music from {date}. The links will appear here on release day.",
+      "pending": "The links to the streaming services will appear here shortly.",
+      "lyricsNote": "Select a song title to read its lyrics in French, English and Chinese."
+    },
+    "videos": {
+      "title": "Videos",
+      "intro": "Music videos, mini musicals and long listening sessions from the studio's three YouTube channels. New uploads appear here automatically."
+    },
+    "about": {
+      "title": "About the studio",
+      "intro": "GSW Music Studio is run by Shengwen Gao from his home in Switzerland.",
+      "body": [
+        "The studio began in December 2024 with French songs for Shengwen's daughter Hélène, among them a set of Christmas songs. Those first recordings are being remastered and will come out again as new albums.",
+        "The songs kept coming. Her holidays became the album La Petite Voyageuse. Her stories became short musicals on YouTube, sung in French and English with Chinese titles and subtitles.",
+        "The Gentle Memories is the other half of the studio: instrumental albums for adults, each built around one place, from Lake Como to the terraces of Fribourg.",
+        "Shengwen writes the lyrics, stories and musical direction himself and produces the recordings and artwork with AI music and image tools. Releases are distributed to streaming services through DistroKid."
+      ],
+      "factsTitle": "Facts",
+      "facts": [
+        [
+          "Name",
+          "GSW Music Studio"
+        ],
+        [
+          "Founded",
+          "2024"
+        ],
+        [
+          "Based in",
+          "Switzerland"
+        ],
+        [
+          "Run by",
+          "Shengwen Gao"
+        ],
+        [
+          "Released as",
+          "GSW Music Studio, Helene & Papa, Shengwen GAO"
+        ],
+        [
+          "Languages",
+          "French, English, Chinese, Italian titles"
+        ],
+        [
+          "Series",
+          "Hélène & Papa, The Gentle Memories, Shengwen GAO"
+        ]
+      ],
+      "faqTitle": "Questions people ask",
+      "faq": [
+        [
+          "Who is behind GSW Music Studio?",
+          "GSW Music Studio is the home studio of Shengwen Gao, a father living in Switzerland. His daughter Hélène inspires the children's songs and often appears in the videos."
+        ],
+        [
+          "What kind of music does GSW Music Studio make?",
+          "Three kinds, each under its own artist name. Helene & Papa is children's music in French, English and Chinese. GSW Music Studio releases background music for cafés, terraces and evenings at home, in the series The Gentle Memories. Shengwen GAO is the name for everything else: songs in Chinese, French and other languages, with videos on Lao Gao's Music World."
+        ],
+        [
+          "Where can I listen?",
+          "All releases are on Spotify, Apple Music, Deezer, YouTube Music and the other major streaming services. Videos are on the YouTube channels Hélène & Papa Music TV, The Gentle Memories and Lao Gao's Music World."
+        ],
+        [
+          "Is the music made with AI?",
+          "Yes, in part. Shengwen writes the lyrics, stories and direction, and uses AI tools to produce the recordings and artwork. Every release is reviewed and edited by him before it goes out."
+        ],
+        [
+          "Can I use the music in my café, video or event?",
+          "Often, yes. Write to the studio with what you have in mind. Details are on the licensing page."
+        ]
+      ]
+    },
+    "licensing": {
+      "title": "Licensing and commissions",
+      "intro": "The studio is small, so you deal with the person who made the music. Three things people ask for most:",
+      "offers": [
+        [
+          "Music for your space",
+          "Background playlists and long-form mixes from The Gentle Memories for cafés, hotels, restaurants and shops. Tell us about the room and the hours, and we'll suggest albums and a licence that fits."
+        ],
+        [
+          "Music for your video",
+          "Use a track in a travel film, a wedding video, a brand clip or a podcast. Most of the catalogue is available for sync licensing at prices that make sense for small creators."
+        ],
+        [
+          "A song for your child",
+          "A personal song in French, English or Chinese about your child's birthday, holiday or favourite animal, written the same way Hélène's songs are."
+        ]
+      ],
+      "cta": "Email the studio",
+      "note": "Write in English, French or Chinese."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "For licensing, commissions, press or just to say that your child likes a song.",
+      "email": "Email",
+      "follow": "Follow the studio"
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": [
+        "This site sets no cookies and runs no analytics or advertising trackers.",
+        "YouTube videos and the Spotify player load only after you click them. When you do, your browser connects to YouTube (Google) or Spotify, and their privacy policies apply. Thirty-second previews are streamed from Apple.",
+        "If you email the studio, your message is used only to answer you.",
+        "Responsible for this site: GSW Music Studio, Switzerland. Contact: contact@gswmusicstudio.com."
+      ]
+    },
+    "footer": {
+      "made": "Made in Switzerland.",
+      "updated": "Catalogue last updated {date}.",
+      "privacy": "Privacy",
+      "feed": "Release feed (RSS)"
+    },
+    "skip": "Skip to content",
+    "home": "Home",
+    "releasedAs": "Released as {artist}",
+    "upcoming": "Coming soon",
+    "lyrics": {
+      "title": "Lyrics",
+      "pageTitle": "{title}: lyrics and translation",
+      "description": "Lyrics of “{title}” by {artist}, in French with English and Chinese translations. Track {n} of {total} on {album}.",
+      "facts": "“{title}” is track {n} of {total} on {album} by {artist}. The song is sung in French and runs {length}. Words and music by {writer}.",
+      "factsUpcoming": "“{title}” is track {n} of {total} on {album} by {artist}, to be released on {date}. The song is sung in French and runs {length}. Words and music by {writer}.",
+      "cols": {
+        "fr": "French (original)",
+        "en": "English",
+        "zh": "Chinese"
+      },
+      "sections": {
+        "verse": "Verse",
+        "chorus": "Chorus",
+        "bridge": "Bridge",
+        "outro": "Ending"
+      },
+      "allSongs": "All songs on {album}",
+      "prev": "Previous song",
+      "next": "Next song",
+      "album": "Album",
+      "track": "Track",
+      "trackOf": "{n} of {total}",
+      "language": "Language",
+      "french": "French",
+      "writer": "Words and music"
+    }
+  },
+  "fr": {
+    "langName": "Français",
+    "nav": {
+      "music": "Musique",
+      "videos": "Vidéos",
+      "about": "À propos",
+      "licensing": "Licences",
+      "contact": "Contact"
+    },
+    "tagline": "Un studio de musique familial et indépendant en Suisse",
+    "metaDescription": "GSW Music Studio est un studio de musique indépendant en Suisse : chansons pour enfants en français pour Hélène, musique lounge européenne avec The Gentle Memories, et chansons en français et en chinois.",
+    "hero": {
+      "title": "Des chansons pour une petite fille, et de la musique pour les longs après-midi d'Europe.",
+      "lede": "GSW Music Studio, c'est le studio maison d'un papa en Suisse. Il publie des chansons en français écrites pour sa fille Hélène, et des albums lounge sur les lacs, les terrasses et les hivers d'Europe.",
+      "ctaMusic": "Parcourir toute la musique",
+      "ctaVideos": "Regarder les vidéos"
+    },
+    "latest": "Dernière sortie",
+    "listen": "Écouter {title}",
+    "listenOn": "Écouter sur",
+    "allReleases": "Toutes les sorties",
+    "worldsTitle": "Trois noms, trois musiques",
+    "worlds": {
+      "helene": {
+        "name": "Hélène & Papa",
+        "kind": "Chansons pour enfants et mini comédies musicales",
+        "text": "Des chansons en français, en anglais et en chinois sur la vraie vie d'une enfant : ses vacances, son Noël, sa licorne et ses rêves de Minecraft. Pour les familles qui élèvent leurs enfants entre plusieurs langues."
+      },
+      "gentle": {
+        "name": "The Gentle Memories",
+        "kind": "Musique d'ambiance pour les cafés, les terrasses et les soirées",
+        "text": "Des albums instrumentaux pour les cafés, les terrasses et les soirées calmes, chacun ancré dans un lieu réel : le lac de Côme, le lac Majeur, Fribourg, une station de ski italienne à la nuit tombée."
+      },
+      "songbook": {
+        "name": "Shengwen GAO",
+        "kind": "Chansons en chinois, en français et dans d'autres langues",
+        "text": "Des chansons qui racontent des histoires, pour les grands, en chinois, en français et dans d'autres langues : le pays natal, les parents, l'amour et la guerre. Les vidéos sont sur la chaîne Lao Gao's Music World."
+      }
+    },
+    "channel": "Chaîne YouTube",
+    "subscribe": "S'abonner sur YouTube",
+    "latestVideos": "Nouveau sur YouTube",
+    "allVideos": "Toutes les vidéos",
+    "play": "Lire la vidéo : {title}",
+    "music": {
+      "title": "Musique",
+      "intro": "Tous les albums et singles publiés par GSW Music Studio, du plus récent au plus ancien dans chaque série. La liste se met à jour toute seule dès qu'une sortie arrive sur les plateformes.",
+      "discography": "Discographie complète",
+      "col": {
+        "title": "Titre",
+        "type": "Format",
+        "released": "Sortie",
+        "tracks": "Titres",
+        "series": "Série"
+      }
+    },
+    "types": {
+      "album": "Album",
+      "ep": "EP",
+      "single": "Single"
+    },
+    "release": {
+      "facts": "{title} est un {type} de {artist} qui compte {n} {trackWord} pour une durée de {length}. Il est sorti le {date}.",
+      "articleAlbum": "",
+      "articleOther": "",
+      "track": "titre",
+      "tracks": "titres",
+      "tracklist": "Liste des titres",
+      "preview": "Écouter un extrait de 30 secondes de {title}",
+      "previewNote": "Les extraits durent 30 secondes et proviennent d'Apple Music.",
+      "artist": "Artiste",
+      "released": "Sortie",
+      "length": "Durée",
+      "genre": "Genre",
+      "series": "Série",
+      "more": "Dans la même série : {world}",
+      "spotifyLoad": "Charger le lecteur Spotify",
+      "spotifyNote": "Le chargement du lecteur connecte votre navigateur à Spotify.",
+      "factsUpcoming": "{title} est un {type} de {artist} qui compte {n} {trackWord} pour une durée de {length}. Il sortira le {date}.",
+      "soon": "Disponible sur Spotify, Apple Music, Deezer et YouTube Music à partir du {date}. Les liens apparaîtront ici le jour de la sortie.",
+      "pending": "Les liens vers les plateformes d’écoute apparaîtront ici très bientôt.",
+      "lyricsNote": "Choisissez un titre pour lire ses paroles en français, en anglais et en chinois."
+    },
+    "videos": {
+      "title": "Vidéos",
+      "intro": "Clips, mini comédies musicales et longues sessions d'écoute des trois chaînes YouTube du studio. Les nouvelles vidéos apparaissent ici automatiquement."
+    },
+    "about": {
+      "title": "À propos du studio",
+      "intro": "GSW Music Studio est animé par Shengwen Gao, depuis sa maison en Suisse.",
+      "body": [
+        "Le studio a commencé en décembre 2024 avec des chansons en français pour Hélène, la fille de Shengwen, dont une série de chansons de Noël. Ces premiers enregistrements sont en cours de remasterisation et ressortiront sous forme de nouveaux albums.",
+        "Les chansons ont continué d'arriver. Ses vacances sont devenues l'album La Petite Voyageuse. Ses histoires sont devenues de courtes comédies musicales sur YouTube, chantées en français et en anglais, avec des titres et des sous-titres en chinois.",
+        "The Gentle Memories est l'autre moitié du studio : des albums instrumentaux pour les adultes, chacun construit autour d'un lieu, du lac de Côme aux terrasses de Fribourg.",
+        "Shengwen écrit lui-même les paroles, les histoires et la direction musicale, et produit les enregistrements et les visuels avec des outils d'IA. Les sorties sont distribuées sur les plateformes par DistroKid."
+      ],
+      "factsTitle": "En bref",
+      "facts": [
+        [
+          "Nom",
+          "GSW Music Studio"
+        ],
+        [
+          "Création",
+          "2024"
+        ],
+        [
+          "Lieu",
+          "Suisse"
+        ],
+        [
+          "Animé par",
+          "Shengwen Gao"
+        ],
+        [
+          "Noms d'artiste",
+          "GSW Music Studio, Helene & Papa, Shengwen GAO"
+        ],
+        [
+          "Langues",
+          "Français, anglais, chinois, titres en italien"
+        ],
+        [
+          "Séries",
+          "Hélène & Papa, The Gentle Memories, Shengwen GAO"
+        ]
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Qui est derrière GSW Music Studio ?",
+          "GSW Music Studio est le studio maison de Shengwen Gao, un papa qui vit en Suisse. Sa fille Hélène inspire les chansons pour enfants et apparaît souvent dans les vidéos."
+        ],
+        [
+          "Quel genre de musique fait GSW Music Studio ?",
+          "Trois genres, chacun sous son propre nom d'artiste. Helene & Papa, c'est de la musique pour enfants en français, en anglais et en chinois. GSW Music Studio publie de la musique d'ambiance pour les cafés, les terrasses et les soirées à la maison, dans la série The Gentle Memories. Shengwen GAO est le nom de tout le reste : des chansons en chinois, en français et dans d'autres langues, avec des vidéos sur Lao Gao's Music World."
+        ],
+        [
+          "Où écouter ?",
+          "Toutes les sorties sont sur Spotify, Apple Music, Deezer, YouTube Music et les autres grandes plateformes. Les vidéos sont sur les chaînes YouTube Hélène & Papa Music TV, The Gentle Memories et Lao Gao's Music World."
+        ],
+        [
+          "La musique est-elle faite avec l'IA ?",
+          "Oui, en partie. Shengwen écrit les paroles, les histoires et la direction, et utilise des outils d'IA pour produire les enregistrements et les visuels. Il relit et retravaille chaque sortie avant sa publication."
+        ],
+        [
+          "Puis-je utiliser la musique dans mon café, ma vidéo ou mon événement ?",
+          "Souvent, oui. Écrivez au studio en décrivant votre projet. Les détails sont sur la page des licences."
+        ]
+      ]
+    },
+    "licensing": {
+      "title": "Licences et commandes",
+      "intro": "Le studio est petit : vous parlez directement à la personne qui a fait la musique. Les trois demandes les plus fréquentes :",
+      "offers": [
+        [
+          "De la musique pour votre lieu",
+          "Des playlists d'ambiance et de longs mix de The Gentle Memories pour les cafés, hôtels, restaurants et boutiques. Décrivez-nous le lieu et les horaires, nous proposerons des albums et une licence adaptée."
+        ],
+        [
+          "De la musique pour votre vidéo",
+          "Utilisez un titre dans un film de voyage, une vidéo de mariage, un clip de marque ou un podcast. La plupart du catalogue est disponible en synchronisation, à des prix pensés pour les petits créateurs."
+        ],
+        [
+          "Une chanson pour votre enfant",
+          "Une chanson personnalisée en français, en anglais ou en chinois sur l'anniversaire, les vacances ou l'animal préféré de votre enfant, écrite comme celles d'Hélène."
+        ]
+      ],
+      "cta": "Écrire au studio",
+      "note": "Écrivez en français, en anglais ou en chinois."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "Pour une licence, une commande, la presse, ou simplement pour dire que votre enfant aime une chanson.",
+      "email": "E-mail",
+      "follow": "Suivre le studio"
+    },
+    "privacy": {
+      "title": "Confidentialité",
+      "body": [
+        "Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience ni traceur publicitaire.",
+        "Les vidéos YouTube et le lecteur Spotify ne se chargent qu'après votre clic. Votre navigateur se connecte alors à YouTube (Google) ou à Spotify, dont les politiques de confidentialité s'appliquent. Les extraits de 30 secondes sont diffusés depuis Apple.",
+        "Si vous écrivez au studio, votre message sert uniquement à vous répondre.",
+        "Responsable du site : GSW Music Studio, Suisse. Contact : contact@gswmusicstudio.com."
+      ]
+    },
+    "footer": {
+      "made": "Fait en Suisse.",
+      "updated": "Catalogue mis à jour le {date}.",
+      "privacy": "Confidentialité",
+      "feed": "Flux des sorties (RSS)"
+    },
+    "skip": "Aller au contenu",
+    "home": "Accueil",
+    "releasedAs": "Publié sous le nom {artist}",
+    "upcoming": "À paraître",
+    "lyrics": {
+      "title": "Paroles",
+      "pageTitle": "{title} : paroles et traduction",
+      "description": "Paroles de « {title} » de {artist}, en français avec traduction en anglais et en chinois. Titre {n} sur {total} de l’album {album}.",
+      "facts": "« {title} » est le titre {n} sur {total} de l’album {album} de {artist}. La chanson est en français et dure {length}. Paroles et musique : {writer}.",
+      "factsUpcoming": "« {title} » est le titre {n} sur {total} de l’album {album} de {artist}, qui sortira le {date}. La chanson est en français et dure {length}. Paroles et musique : {writer}.",
+      "cols": {
+        "fr": "Français (original)",
+        "en": "Anglais",
+        "zh": "Chinois"
+      },
+      "sections": {
+        "verse": "Couplet",
+        "chorus": "Refrain",
+        "bridge": "Pont",
+        "outro": "Fin"
+      },
+      "allSongs": "Toutes les chansons de {album}",
+      "prev": "Chanson précédente",
+      "next": "Chanson suivante",
+      "album": "Album",
+      "track": "Titre",
+      "trackOf": "{n} sur {total}",
+      "language": "Langue",
+      "french": "Français",
+      "writer": "Paroles et musique"
+    }
+  },
+  "zh": {
+    "langName": "中文",
+    "nav": {
+      "music": "音乐",
+      "videos": "视频",
+      "about": "关于",
+      "licensing": "授权合作",
+      "contact": "联系"
+    },
+    "tagline": "瑞士的一间独立家庭音乐工作室",
+    "metaDescription": "GSW Music Studio 是位于瑞士的独立音乐工作室：为女儿 Hélène 写的法语儿歌、The Gentle Memories 欧洲休闲音乐，以及法语和中文歌曲。",
+    "hero": {
+      "title": "给一个小女孩的歌，和给欧洲漫长午后的音乐。",
+      "lede": "GSW Music Studio 是一位爸爸在瑞士家中的工作室。这里发行他为女儿 Hélène 写的法语儿歌，也发行关于欧洲湖泊、露台与冬天的休闲音乐专辑。",
+      "ctaMusic": "浏览全部音乐",
+      "ctaVideos": "观看视频"
+    },
+    "latest": "最新发行",
+    "listen": "收听《{title}》",
+    "listenOn": "收听平台",
+    "allReleases": "全部作品",
+    "worldsTitle": "三个名字，三种音乐",
+    "worlds": {
+      "helene": {
+        "name": "Hélène & Papa",
+        "kind": "儿歌与迷你音乐剧",
+        "text": "用法语、英语和中文写下一个真实孩子的生活：她的假期、她的圣诞节、她的独角兽和她的 Minecraft 梦。写给在多种语言之间养育孩子的家庭。"
+      },
+      "gentle": {
+        "name": "The Gentle Memories",
+        "kind": "适合咖啡馆、露台和夜晚的背景音乐",
+        "text": "适合咖啡馆、露台和安静夜晚的器乐专辑，每一张都落在一个真实的地方：科莫湖、马焦雷湖、弗里堡，或入夜后的意大利滑雪小镇。"
+      },
+      "songbook": {
+        "name": "Shengwen GAO",
+        "kind": "中文、法文及其他语言的歌曲",
+        "text": "写给大人的、有故事的歌，有中文、法文和其他语言：唱故乡、父母、爱情与战争。视频发布在频道 Lao Gao's Music World。"
+      }
+    },
+    "channel": "YouTube 频道",
+    "subscribe": "在 YouTube 订阅",
+    "latestVideos": "YouTube 最新视频",
+    "allVideos": "全部视频",
+    "play": "播放视频：{title}",
+    "music": {
+      "title": "音乐",
+      "intro": "GSW Music Studio 发行的全部专辑和单曲，每个系列内按时间从新到旧排列。新作品上线流媒体平台后，这里会自动更新。",
+      "discography": "完整作品列表",
+      "col": {
+        "title": "标题",
+        "type": "类型",
+        "released": "发行日期",
+        "tracks": "曲目数",
+        "series": "系列"
+      }
+    },
+    "types": {
+      "album": "专辑",
+      "ep": "EP",
+      "single": "单曲"
+    },
+    "release": {
+      "facts": "《{title}》是 {artist} 的{type}，共 {n} 首，全长 {length}，发行于 {date}。",
+      "articleAlbum": "",
+      "articleOther": "",
+      "track": "首",
+      "tracks": "首",
+      "tracklist": "曲目",
+      "preview": "试听《{title}》30 秒",
+      "previewNote": "试听片段为 30 秒，由 Apple Music 提供。",
+      "artist": "艺人",
+      "released": "发行日期",
+      "length": "时长",
+      "genre": "风格",
+      "series": "系列",
+      "more": "{world} 系列的其他作品",
+      "spotifyLoad": "加载 Spotify 播放器",
+      "spotifyNote": "加载播放器后，你的浏览器会连接到 Spotify。",
+      "factsUpcoming": "《{title}》是 {artist} 的{type}，共 {n} 首，全长 {length}，将于 {date} 发行。",
+      "soon": "{date} 起可在 Spotify、Apple Music、Deezer 和 YouTube Music 收听。发行当天，这里会出现各平台的链接。",
+      "pending": "各平台的链接很快会出现在这里。",
+      "lyricsNote": "点击歌名可以看这首歌的法语歌词，以及英文和中文翻译。"
+    },
+    "videos": {
+      "title": "视频",
+      "intro": "工作室三个 YouTube 频道的音乐视频、迷你音乐剧和长时间聆听合集。新视频会自动出现在这里。"
+    },
+    "about": {
+      "title": "关于工作室",
+      "intro": "GSW Music Studio 由 Shengwen Gao 在瑞士的家中经营。",
+      "body": [
+        "工作室始于 2024 年 12 月，最早的作品是写给女儿 Hélène 的法语歌，其中有一组圣诞歌曲。这些早期录音正在重新制作母带，之后会以新专辑的形式再次发行。",
+        "歌越写越多。她的假期成了专辑《La Petite Voyageuse》；她的故事成了 YouTube 上的迷你音乐剧，用法语和英语演唱，配有中文标题和字幕。",
+        "The Gentle Memories 是工作室的另一半：写给大人的器乐专辑，每一张都围绕一个地方，从科莫湖到弗里堡的露台。",
+        "歌词、故事和音乐方向由 Shengwen 本人创作，录音和视觉部分借助 AI 音乐与图像工具制作。作品通过 DistroKid 发行到各大流媒体平台。"
+      ],
+      "factsTitle": "基本信息",
+      "facts": [
+        [
+          "名称",
+          "GSW Music Studio"
+        ],
+        [
+          "成立",
+          "2024 年"
+        ],
+        [
+          "所在地",
+          "瑞士"
+        ],
+        [
+          "主理人",
+          "Shengwen Gao"
+        ],
+        [
+          "发行署名",
+          "GSW Music Studio、Helene & Papa、Shengwen GAO"
+        ],
+        [
+          "语言",
+          "法语、英语、中文，部分曲名为意大利语"
+        ],
+        [
+          "系列",
+          "Hélène & Papa、The Gentle Memories、Shengwen GAO"
+        ]
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "GSW Music Studio 是谁做的？",
+          "GSW Music Studio 是 Shengwen Gao 的家庭工作室，他住在瑞士。女儿 Hélène 是儿歌的灵感来源，也经常出现在视频里。"
+        ],
+        [
+          "GSW Music Studio 做什么类型的音乐？",
+          "三类，各用一个艺人名。Helene & Papa 是法语、英语和中文的儿童音乐；GSW Music Studio 发行适合咖啡馆、露台和居家夜晚的背景音乐，系列名为 The Gentle Memories；Shengwen GAO 是其他所有歌曲的署名，包括中文、法文和其他语言的歌，视频在 Lao Gao's Music World。"
+        ],
+        [
+          "在哪里可以听到？",
+          "所有作品都已上线 Spotify、Apple Music、Deezer、YouTube Music 等主流平台。视频在 YouTube 频道 Hélène & Papa Music TV、The Gentle Memories 和 Lao Gao's Music World。"
+        ],
+        [
+          "这些音乐是用 AI 做的吗？",
+          "部分是。歌词、故事和方向由 Shengwen 创作，录音和画面借助 AI 工具制作，每一首发行前都由他本人审听和修改。"
+        ],
+        [
+          "我可以在咖啡馆、视频或活动里使用这些音乐吗？",
+          "通常可以。请写信告诉工作室你的想法，详情见授权合作页面。"
+        ]
+      ]
+    },
+    "licensing": {
+      "title": "授权与定制",
+      "intro": "工作室很小，所以和你沟通的就是做音乐的人。最常见的三种合作：",
+      "offers": [
+        [
+          "为你的空间配乐",
+          "为咖啡馆、酒店、餐厅和店铺提供 The Gentle Memories 的背景歌单和长时间混音。告诉我们空间和营业时间，我们会推荐合适的专辑和授权方式。"
+        ],
+        [
+          "为你的视频配乐",
+          "在旅行影片、婚礼视频、品牌短片或播客里使用我们的曲目。大部分作品都可以做同步授权，价格对小型创作者友好。"
+        ],
+        [
+          "给孩子的一首歌",
+          "用法语、英语或中文，为孩子的生日、假期或最爱的小动物写一首专属的歌，写法和 Hélène 的歌一样。"
+        ]
+      ],
+      "cta": "给工作室写邮件",
+      "note": "可以用中文、英语或法语来信。"
+    },
+    "contact": {
+      "title": "联系",
+      "intro": "授权、定制、媒体采访，或者只是想说一声你家孩子喜欢某首歌，都欢迎来信。",
+      "email": "邮箱",
+      "follow": "关注工作室"
+    },
+    "privacy": {
+      "title": "隐私",
+      "body": [
+        "本站不使用 Cookie，也没有任何统计或广告追踪。",
+        "YouTube 视频和 Spotify 播放器只有在你点击后才会加载。点击后，浏览器会连接到 YouTube（Google）或 Spotify，适用它们各自的隐私政策。30 秒试听片段来自 Apple。",
+        "如果你给工作室写邮件，邮件内容只用于回复你。",
+        "网站负责人：GSW Music Studio，瑞士。联系邮箱：contact@gswmusicstudio.com。"
+      ]
+    },
+    "footer": {
+      "made": "制作于瑞士。",
+      "updated": "作品目录更新于 {date}。",
+      "privacy": "隐私",
+      "feed": "新作订阅（RSS）"
+    },
+    "skip": "跳到正文",
+    "home": "首页",
+    "releasedAs": "发行署名：{artist}",
+    "upcoming": "即将发行",
+    "lyrics": {
+      "title": "歌词",
+      "pageTitle": "《{title}》歌词与翻译",
+      "description": "{artist}《{title}》的法语歌词，附英文和中文翻译。专辑《{album}》第 {n} 首，共 {total} 首。",
+      "facts": "《{title}》是 {artist} 专辑《{album}》的第 {n} 首（共 {total} 首），法语演唱，时长 {length}。词曲：{writer}。",
+      "factsUpcoming": "《{title}》是 {artist} 专辑《{album}》的第 {n} 首（共 {total} 首），专辑将于 {date} 发行。法语演唱，时长 {length}。词曲：{writer}。",
+      "cols": {
+        "fr": "法语（原文）",
+        "en": "英文",
+        "zh": "中文"
+      },
+      "sections": {
+        "verse": "主歌",
+        "chorus": "副歌",
+        "bridge": "桥段",
+        "outro": "尾声"
+      },
+      "allSongs": "《{album}》的全部歌曲",
+      "prev": "上一首",
+      "next": "下一首",
+      "album": "专辑",
+      "track": "曲序",
+      "trackOf": "第 {n} 首，共 {total} 首",
+      "language": "语言",
+      "french": "法语",
+      "writer": "词曲"
+    }
+  }
+}
