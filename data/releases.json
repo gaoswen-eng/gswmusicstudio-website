@@ -402,7 +402,8 @@
     "links": {
       "apple": "https://music.apple.com/us/album/after-ski-italia-vintage-italian-disco/1877004811",
       "spotifyArtist": "https://open.spotify.com/artist/2ayKROG0rxcj857bwVVe2i",
-      "spotify": "https://open.spotify.com/album/0wwoqxSlDb6GBJGv4mEK32"
+      "spotify": "https://open.spotify.com/album/0wwoqxSlDb6GBJGv4mEK32",
+      "deezer": "https://www.deezer.com/album/916618191"
     }
   },
   {
@@ -462,7 +463,83 @@
     "links": {
       "apple": "https://music.apple.com/us/album/la-petite-voyageuse/1876217232",
       "spotifyArtist": "https://open.spotify.com/artist/2ayKROG0rxcj857bwVVe2i",
-      "spotify": "https://open.spotify.com/album/6dvvukupIAwk6eOxBFS8UC"
+      "spotify": "https://open.spotify.com/album/6dvvukupIAwk6eOxBFS8UC",
+      "deezer": "https://www.deezer.com/album/914479361"
+    }
+  },
+  {
+    "slug": "women-de-baihualin",
+    "title": "我们的白桦林",
+    "artist": "Shengwen GAO",
+    "type": "album",
+    "date": "2026-02-14",
+    "genre": "Folk",
+    "world": "songbook",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "我们的白桦林",
+        "ms": 209000,
+        "preview": null
+      },
+      {
+        "n": 2,
+        "title": "我们曾经年少",
+        "ms": 204000,
+        "preview": null
+      },
+      {
+        "n": 3,
+        "title": "又一次遇见你",
+        "ms": 224000,
+        "preview": null
+      },
+      {
+        "n": 4,
+        "title": "十月的马约卡",
+        "ms": 204000,
+        "preview": null
+      },
+      {
+        "n": 5,
+        "title": "今年的第一场雪",
+        "ms": 162000,
+        "preview": null
+      },
+      {
+        "n": 6,
+        "title": "朋友们你们还好吗",
+        "ms": 214000,
+        "preview": null
+      },
+      {
+        "n": 7,
+        "title": "四十年后再相见",
+        "ms": 172000,
+        "preview": null
+      },
+      {
+        "n": 8,
+        "title": "那时候不懂什么是愁",
+        "ms": 154000,
+        "preview": null
+      },
+      {
+        "n": 9,
+        "title": "得不到才是人生常态",
+        "ms": 191000,
+        "preview": null
+      },
+      {
+        "n": 10,
+        "title": "我们终于说再见",
+        "ms": 169000,
+        "preview": null
+      }
+    ],
+    "coverSrc": "https://cdn-images.dzcdn.net/images/cover/38d5140e7d6da818355a0ea1d0f5b4b8/1000x1000-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/album/914005281"
     }
   },
   {
@@ -483,7 +560,8 @@
     ],
     "coverSrc": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2731a5f87d111c9410430ed48d7",
     "links": {
-      "spotify": "https://open.spotify.com/album/4atdGzTSoxQBRIxrBhmOlj"
+      "spotify": "https://open.spotify.com/album/4atdGzTSoxQBRIxrBhmOlj",
+      "deezer": "https://www.deezer.com/album/916323591"
     }
   }
 ]

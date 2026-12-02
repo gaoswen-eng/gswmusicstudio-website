@@ -27,7 +27,7 @@
       "name": "Shengwen GAO",
       "alsoKnownAs": [],
       "appleId": null,
-      "deezerId": null,
+      "deezerId": "292620931",
       "spotifyId": "737sR4bqL9zLDIijErjiG0",
       "defaultWorld": "songbook"
     }
@@ -46,6 +46,14 @@
       "slug": "xiangwang-guangming-de-ren",
       "artist": "Shengwen GAO",
       "date": "2026-02-08",
+      "world": "songbook"
+    }
+  ],
+  "deezerOnly": [
+    {
+      "id": "914005281",
+      "slug": "women-de-baihualin",
+      "artist": "Shengwen GAO",
       "world": "songbook"
     }
   ],

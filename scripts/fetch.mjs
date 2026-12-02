@@ -83,6 +83,18 @@ for (const [slug, id] of Object.entries(cfg.spotifyAlbums || {})) {
 console.log('Spotify ok');
 
 // ---------- Deezer ----------
+// Releases that are on Deezer but not on Apple Music or Spotify (listed by hand in site.config.json).
+for (const s of cfg.deezerOnly || []) {
+  try {
+    const a = await (await get(`https://api.deezer.com/album/${s.id}`)).json();
+    if (a.error) throw new Error(a.error.message);
+    const tracks = (a.tracks?.data || []).map((t, i) => ({ n: i + 1, title: t.title, ms: t.duration * 1000, preview: null }));
+    upsert({
+      slug: s.slug, title: s.title || a.title, artist: s.artist, type: typeOf('', tracks.length), date: a.release_date,
+      genre: a.genres?.data?.[0]?.name || null, world: s.world, tracks, coverSrc: a.cover_xl, links: { deezer: a.link },
+    });
+  } catch (e) { warn(`Deezer album ${s.id} failed: ${e.message}`); }
+}
 try {
   const dz = [];
   for (const artist of cfg.artists) {
