@@ -123,11 +123,17 @@ const outReleases = [...releases.values()].sort((a, b) => b.date.localeCompare(a
 await fs.writeFile(path.join(root, 'data/releases.json'), JSON.stringify(outReleases, null, 2));
 
 // ---------- YouTube (channel RSS) ----------
+// Only regular (horizontal) videos are shown on the site. YouTube keeps two hidden playlists per channel:
+// "UULF…" holds the regular videos, "UUSH…" the vertical Shorts. We read the first and use the second
+// to drop any Short that was saved earlier.
 const videos = new Map(prevVideos.map((v) => [v.id, v]));
 const unxml = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 for (const ch of cfg.channels) {
   try {
-    const xml = await (await get(`https://www.youtube.com/feeds/videos.xml?channel_id=${ch.id}`)).text();
+    const feed = (prefix) => get(`https://www.youtube.com/feeds/videos.xml?playlist_id=${prefix}${ch.id.slice(2)}`).then((r) => r.text());
+    const xml = await feed('UULF');
+    const shorts = await feed('UUSH').catch(() => '');
+    for (const m of shorts.matchAll(/<yt:videoId>(.*?)<\/yt:videoId>/g)) videos.delete(m[1]);
     for (const entry of xml.split('<entry>').slice(1)) {
       const pick = (re) => unxml((entry.match(re) || [])[1] || '');
       const id = pick(/<yt:videoId>(.*?)<\/yt:videoId>/);
