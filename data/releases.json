@@ -1,5 +1,83 @@
 [
   {
+    "slug": "ou-es-tu-papa-noel",
+    "title": "Où es-tu, Papa Noël ?",
+    "artist": "Helene & Papa",
+    "type": "album",
+    "date": "2026-12-11",
+    "genre": "Children's Music",
+    "copyright": "℗ 2026 GSW Music Studio",
+    "world": "helene",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Je décore mon sapin",
+        "ms": 193800,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/41/0c/00410cd2-5148-d6f0-7d00-24c5c084865b/mzaf_15633203582352648793.plus.aac.p.m4a"
+      },
+      {
+        "n": 2,
+        "title": "Où es-tu, Papa Noël ?",
+        "ms": 215360,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/3b/cb/883bcb28-d7fb-ac3d-e584-cd8b8c6ce01a/mzaf_13099654463253098088.plus.aac.p.m4a"
+      },
+      {
+        "n": 3,
+        "title": "Cher Saint Nicolas",
+        "ms": 128600,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/f1/38/f8f13875-4f35-3a1a-4e98-4f1dd510e889/mzaf_2719161476600108086.plus.aac.p.m4a"
+      },
+      {
+        "n": 4,
+        "title": "La première neige",
+        "ms": 185400,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/c0/fc/8ac0fcdc-8a0e-3b95-5b1a-4338b099af14/mzaf_15443106264558472581.plus.aac.p.m4a"
+      },
+      {
+        "n": 5,
+        "title": "Le calendrier de l'Avent",
+        "ms": 225480,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/2c/49/c12c4982-fde8-fc21-0b77-eb338a568ab9/mzaf_13478063346646511994.plus.aac.p.m4a"
+      },
+      {
+        "n": 6,
+        "title": "Les lutins farceurs",
+        "ms": 155360,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/09/c2/3c09c237-df7d-6bce-df6f-154154f9b90d/mzaf_12077274550135709007.plus.aac.p.m4a"
+      },
+      {
+        "n": 7,
+        "title": "Le marché de Noël de Colmar",
+        "ms": 173000,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/a0/e3/dca0e3b1-b5b4-9189-70ab-04df750f74d0/mzaf_2329339510019922595.plus.aac.p.m4a"
+      },
+      {
+        "n": 8,
+        "title": "Notre sapin aux mille feux",
+        "ms": 147520,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/4c/e8/dc4ce8b7-b020-538d-6851-2ab685634048/mzaf_4018164068396333723.plus.aac.p.m4a"
+      },
+      {
+        "n": 9,
+        "title": "Colmar, un air de Noël",
+        "ms": 124160,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/4e/b8/d44eb853-2fbc-79c6-8e83-513674b5a341/mzaf_4738018713685013008.plus.aac.p.m4a"
+      },
+      {
+        "n": 10,
+        "title": "J'attends le Papa Noël",
+        "ms": 162600,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/08/c9/0908c994-5f05-1dcb-8674-d734781720af/mzaf_9643478650705171146.plus.aac.p.m4a"
+      }
+    ],
+    "coverSrc": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/6b/4f/ad6b4f24-d1c9-27b1-bbb7-bae428b0574a/artwork.jpg/600x600bb.jpg",
+    "links": {
+      "apple": "https://music.apple.com/us/album/o%C3%B9-es-tu-papa-no%C3%ABl/6842599988",
+      "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx",
+      "deezer": "https://www.deezer.com/album/1161700202"
+    }
+  },
+  {
     "slug": "la-premiere-neige",
     "title": "La première neige",
     "artist": "Helene & Papa",
