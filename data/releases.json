@@ -1,5 +1,82 @@
 [
   {
+    "slug": "ou-es-tu-papa-noel-versions-instrumentales-version-instrumentale",
+    "title": "Où es-tu, Papa Noël ? (Versions instrumentales) [Version instrumentale]",
+    "artist": "Helene & Papa",
+    "type": "album",
+    "date": "2026-12-12",
+    "genre": "Children's Music",
+    "copyright": "℗ 2026 GSW Music Studio",
+    "world": "helene",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Je décore mon sapin (Version instrumentale)",
+        "ms": 188600,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/c8/be/38c8be9e-1585-2630-4d59-1bcf4bd5ff47/mzaf_13660802750654824448.plus.aac.p.m4a"
+      },
+      {
+        "n": 2,
+        "title": "Où es-tu, Papa Noël ? (Version instrumentale)",
+        "ms": 198720,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/cd/5a/58cd5a4b-09ee-bf52-827a-35269f64ec68/mzaf_18093874218797943737.plus.aac.p.m4a"
+      },
+      {
+        "n": 3,
+        "title": "Cher Saint Nicolas (Version instrumentale)",
+        "ms": 128960,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/44/f8/b244f851-5036-2851-7a5b-5f5a83383771/mzaf_9061155446974568114.plus.aac.p.m4a"
+      },
+      {
+        "n": 4,
+        "title": "La première neige (Version instrumentale)",
+        "ms": 165520,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/a4/be/eaa4be14-6a82-45e3-422f-e44f404263d4/mzaf_174511440895494651.plus.aac.p.m4a"
+      },
+      {
+        "n": 5,
+        "title": "Le calendrier de l'Avent (Version instrumentale)",
+        "ms": 202560,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/6d/54/cd6d5488-b54e-725b-0dad-bc19ba752338/mzaf_9101333959937229475.plus.aac.p.m4a"
+      },
+      {
+        "n": 6,
+        "title": "Les lutins farceurs (Version instrumentale)",
+        "ms": 139000,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/c5/79/97c57925-cf64-a9b7-195f-856082745a1c/mzaf_9327175647683607089.plus.aac.p.m4a"
+      },
+      {
+        "n": 7,
+        "title": "Le marché de Noël de Colmar (Version instrumentale)",
+        "ms": 181800,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/73/d2/bf73d27d-a7f7-9199-c495-b034f5ea827e/mzaf_9656275527532425991.plus.aac.p.m4a"
+      },
+      {
+        "n": 8,
+        "title": "Notre sapin aux mille feux (Version instrumentale)",
+        "ms": 146440,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/04/46/ee044619-8747-423c-4b99-29c00174f35f/mzaf_17127921610993918696.plus.aac.p.m4a"
+      },
+      {
+        "n": 9,
+        "title": "Colmar, un air de Noël (Version instrumentale)",
+        "ms": 123000,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/0b/32/c30b3289-23f6-05b3-24bf-0f1229591f85/mzaf_1572808149682955503.plus.aac.p.m4a"
+      },
+      {
+        "n": 10,
+        "title": "J'attends le Papa Noël (Version instrumentale)",
+        "ms": 177480,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/f4/a7/6df4a7e5-4a87-67e1-6947-54c81cbc7722/mzaf_17345967863628531805.plus.aac.p.m4a"
+      }
+    ],
+    "coverSrc": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/dd/4c/a1dd4c48-53f8-806e-290d-01ee04e2125e/artwork.jpg/600x600bb.jpg",
+    "links": {
+      "apple": "https://music.apple.com/us/album/o%C3%B9-es-tu-papa-no%C3%ABl-versions-instrumentales-version/6843025789",
+      "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx"
+    }
+  },
+  {
     "slug": "ou-es-tu-papa-noel",
     "title": "Où es-tu, Papa Noël ?",
     "artist": "Helene & Papa",
