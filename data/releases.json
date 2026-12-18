@@ -1,5 +1,83 @@
 [
   {
+    "slug": "berceuses-de-noel-ou-es-tu-papa-noel",
+    "title": "Berceuses de Noël – Où es-tu, Papa Noël ?",
+    "artist": "Helene & Papa",
+    "type": "album",
+    "date": "2026-12-18",
+    "genre": "Children's Music",
+    "copyright": "℗ 2026 GSW Music Studio",
+    "world": "helene",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Je décore mon sapin (Berceuse)",
+        "ms": 228840,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/10/db/2310dba8-bf94-8679-dae0-524ec3c252a4/mzaf_6332242910222058530.plus.aac.p.m4a"
+      },
+      {
+        "n": 2,
+        "title": "Où es-tu, Papa Noël ? (Berceuse)",
+        "ms": 203400,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/73/b0/ca73b0d4-6322-9a38-8591-57eb41b740a6/mzaf_11261372339096000375.plus.aac.p.m4a"
+      },
+      {
+        "n": 3,
+        "title": "Cher Saint Nicolas (Berceuse)",
+        "ms": 176960,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/6a/0a/016a0aac-27b8-1600-6624-0833daf0aeac/mzaf_8586449963224187295.plus.aac.p.m4a"
+      },
+      {
+        "n": 4,
+        "title": "La première neige (Berceuse)",
+        "ms": 210560,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/c3/be/52c3be22-1c90-5283-d5b8-25fe80fca5d4/mzaf_9039090298433633779.plus.aac.p.m4a"
+      },
+      {
+        "n": 5,
+        "title": "Le calendrier de l'Avent (Berceuse)",
+        "ms": 214200,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/71/02/03710297-6ec4-e77b-1e5b-455648adddc5/mzaf_3348623936643620559.plus.aac.p.m4a"
+      },
+      {
+        "n": 6,
+        "title": "Les lutins farceurs (Berceuse)",
+        "ms": 168600,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/1f/cb/861fcbae-6b51-89f9-de41-c7808d6dd642/mzaf_17880517681736368674.plus.aac.p.m4a"
+      },
+      {
+        "n": 7,
+        "title": "Le marché de Noël de Colmar (Berceuse)",
+        "ms": 193800,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/54/e1/6454e103-87a9-3a13-948b-04423079b14d/mzaf_15038884641809781802.plus.aac.p.m4a"
+      },
+      {
+        "n": 8,
+        "title": "Notre sapin aux mille feux (Berceuse)",
+        "ms": 163200,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/a7/0d/dda70d36-ad97-c6d9-f02a-77308fdbd92b/mzaf_4181358767192307546.plus.aac.p.m4a"
+      },
+      {
+        "n": 9,
+        "title": "Colmar, un air de Noël (Berceuse)",
+        "ms": 143800,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/6c/d1/ea6cd1be-3ebd-848b-e818-1ffc868aeb8f/mzaf_18419452747089817977.plus.aac.p.m4a"
+      },
+      {
+        "n": 10,
+        "title": "J'attends le Papa Noël (Berceuse)",
+        "ms": 178160,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/5d/ec/075decdd-6635-8d9a-2308-8d465c8ddb17/mzaf_6044618757483829771.plus.aac.p.m4a"
+      }
+    ],
+    "coverSrc": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/6a/e3/8e6ae376-4f39-25e4-282c-7e7454d5e330/artwork.jpg/600x600bb.jpg",
+    "links": {
+      "apple": "https://music.apple.com/us/album/berceuses-de-no%C3%ABl-o%C3%B9-es-tu-papa-no%C3%ABl/6842620148",
+      "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx",
+      "deezer": "https://www.deezer.com/album/1161775052"
+    }
+  },
+  {
     "slug": "ou-es-tu-papa-noel-versions-instrumentales-version-instrumentale",
     "title": "Où es-tu, Papa Noël ? (Versions instrumentales) [Version instrumentale]",
     "artist": "Helene & Papa",
