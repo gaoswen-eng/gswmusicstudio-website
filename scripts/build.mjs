@@ -12,7 +12,8 @@ const blurbs = await read('content/releases.json');
 const fetched = await read('data/releases.json');
 const announced = await read('content/upcoming.json').catch(() => []);
 const releases = [...fetched, ...announced.filter((u) => !fetched.some((r) => r.slug === u.slug))].sort((a, b) => b.date.localeCompare(a.date));
-// Lyrics: one file per album in content/lyrics/, matched to tracks by track number.
+// Lyrics: one file per album in content/lyrics/, matched to tracks by title
+// (the stores may change the track order or leave a song out).
 const lyrics = {};
 for (const file of await fs.readdir(path.join(root, 'content/lyrics')).catch(() => [])) {
   if (file.endsWith('.json')) lyrics[file.replace('.json', '')] = await read(`content/lyrics/${file}`);
@@ -26,7 +27,8 @@ const dist = path.join(root, 'dist');
 const today = new Date().toISOString().slice(0, 10);
 
 // ---------- helpers ----------
-const e = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// (a French " ?" must not fall onto the next line on its own)
+const e = (s) => String(s ?? '').replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? '');
 const url = (lang, p) => (lang === 'en' ? '' : '/' + lang) + p;
 const fmtDate = (d, lang) => new Intl.DateTimeFormat(HTML_LANG[lang], { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(d));
@@ -40,7 +42,17 @@ const isoDur = (ms) => `PT${Math.floor(ms / 60000)}M${Math.round((ms % 60000) / 
 const cover = (r) => `/covers/${r.slug}.jpg`;
 const isUpcoming = (r) => r.date > today;
 const inStores = (r) => Boolean(r.links.apple || r.links.spotify || r.links.deezer);
-const songOf = (r, n) => lyrics[r.slug]?.songs.find((x) => x.n === n);
+const plain = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+const songOf = (r, track) => lyrics[r.slug]?.songs.find((x) => plain(x.title) === plain(track.title));
+const songsOf = (r) => r.tracks.map((track) => ({ ...songOf(r, track), n: track.n, track })).filter((x) => x.slug);
+for (const r of releases) for (const x of lyrics[r.slug]?.songs || []) if (!songsOf(r).some((y) => y.slug === x.slug)) console.warn(`  ! lyrics "${x.title}" match no track on ${r.title}`);
+// Search engines cut descriptions at about 160 characters: end at a sentence or a word.
+const short = (s, max = 158) => {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const stop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('。') );
+  return stop > 60 ? cut.slice(0, stop + 1) : cut.slice(0, cut.lastIndexOf(' ') > 60 ? cut.lastIndexOf(' ') : max).replace(/[\s,:;，：；]+$/, '') + '…';
+};
 const songPath = (r, song) => `/music/${r.slug}/${song.slug}/`;
 const channelOf = (world) => cfg.channels.find((c) => c.world === world);
 const ytUrl = (c) => `https://www.youtube.com/@${c.handle}`;
@@ -70,7 +82,7 @@ const studioLd = {
   name: cfg.name,
   alternateName: [...new Set(liveArtists.flatMap((a) => [a.name, ...a.alsoKnownAs]))].filter((n) => n !== cfg.name),
   url: SITE + '/',
-  logo: `${SITE}/favicon.svg`,
+  logo: `${SITE}/icon-512.png`,
   email: cfg.email,
   foundingDate: '2024',
   founder: { '@type': 'Person', name: cfg.founder },
@@ -104,7 +116,8 @@ const listenList = (r, lang) => !inStores(r)
   ? `<p class="soon">${e(isUpcoming(r) ? fill(T[lang].release.soon, { date: fmtDate(r.date, lang) }) : T[lang].release.pending)}</p>${channelOf(r.world) ? `<p><a class="btn" href="${ytUrl(channelOf(r.world))}" rel="noopener">${e(T[lang].subscribe)}</a></p>` : ''}`
   : `<ul class="listen">${listenLinks(r).map(([label, href]) => `<li><a class="btn" href="${e(href)}" rel="noopener">${label}</a></li>`).join('')}</ul>`;
 
-const page = ({ lang, pathname, title, description, body, ld = [], ogImage, bodyClass = '' }) => {
+const page = ({ lang, pathname, title, description: long, body, ld = [], ogImage, bodyClass = '' }) => {
+  const description = short(long);
   const t = T[lang];
   const full = pathname === '/' ? `${cfg.name}: ${t.tagline}` : `${title} | ${cfg.name}`;
   const canonical = SITE + url(lang, pathname);
@@ -124,13 +137,16 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${HTML_LANG[l]}" href="${SIT
 <link rel="alternate" hreflang="x-default" href="${SITE + pathname}">
 <link rel="alternate" type="application/rss+xml" title="${e(cfg.name)}" href="/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#EAF2EF">
 <meta property="og:site_name" content="${e(cfg.name)}">
 <meta property="og:title" content="${e(full)}">
 <meta property="og:description" content="${e(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:type" content="${ogImage && pathname.startsWith('/music/') && pathname.length > 7 ? (pathname.split('/').length > 4 ? 'music.song' : 'music.album') : 'website'}">
-<meta property="og:image" content="${SITE}${ogImage || cover(releases[0])}">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${SITE}${ogImage || '/og.jpg'}">
+<meta name="twitter:card" content="${ogImage ? 'summary' : 'summary_large_image'}">
 <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">${JSON.stringify(graph).replace(/</g, '\\u003c')}</script>
@@ -176,6 +192,10 @@ const crumbs = (lang, items) => ({
   '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + url(lang, p) })),
 });
+const artistLd = (r) => {
+  const a = cfg.artists.find((x) => x.name === r.artist);
+  return { '@type': 'MusicGroup', name: r.artist, sameAs: a?.spotifyId ? `https://open.spotify.com/artist/${a.spotifyId}` : undefined };
+};
 const albumLd = (r, lang) => ({
   '@type': 'MusicAlbum',
   '@id': `${SITE}/music/${r.slug}/#album`,
@@ -186,10 +206,10 @@ const albumLd = (r, lang) => ({
   genre: r.genre || undefined,
   numTracks: r.tracks.length,
   albumReleaseType: { album: 'https://schema.org/AlbumRelease', ep: 'https://schema.org/EPRelease', single: 'https://schema.org/SingleRelease' }[r.type],
-  byArtist: { '@id': `${SITE}/#studio` },
+  byArtist: artistLd(r),
   description: blurbs[r.slug]?.[lang],
   sameAs: PLATFORMS.map(([k]) => r.links[k]).filter(Boolean),
-  track: r.tracks.map((t) => ({ '@type': 'MusicRecording', position: t.n, name: t.title, duration: t.ms ? isoDur(t.ms) : undefined, url: songOf(r, t.n) ? SITE + url(lang, songPath(r, songOf(r, t.n))) : undefined })),
+  track: r.tracks.map((t) => ({ '@type': 'MusicRecording', position: t.n, name: t.title, duration: t.ms ? isoDur(t.ms) : undefined, url: songOf(r, t) ? SITE + url(lang, songPath(r, songOf(r, t))) : undefined })),
 });
 
 // ---------- pages ----------
@@ -200,7 +220,9 @@ for (const lang of LANGS) {
   // Home
   {
     const latest = releases[0];
-    const fan = [1, 3, 0, 4, 2].map((i) => releases[i]).filter(Boolean);
+    // The newest release in the middle, then the other kinds of music around it, so the fan never shows one series only.
+    const rest = [0, 1, 2].flatMap((i) => WORLDS.map((w) => byWorld(w).filter((r) => r !== latest && !cfg.notInHero?.includes(r.slug))[i]).filter((r) => r && (i || r.world !== latest.world)));
+    const fan = [rest[2], rest[0], latest, rest[1], rest[3]].filter(Boolean);
     const worldBlocks = WORLDS.map((w) => {
       const ch = channelOf(w);
       return `<section class="world world-${w}" aria-labelledby="w-${w}">
@@ -307,7 +329,7 @@ ${groups}
     <section>
       <h2>${e(tr.tracklist)}</h2>
       <ol class="tracks">
-        ${r.tracks.map((x) => `<li>${x.preview ? `<button class="preview" data-src="${e(x.preview)}" aria-label="${e(fill(tr.preview, { title: x.title }))}" aria-pressed="false"></button>` : '<span class="preview-none"></span>'}<span class="track-title">${songOf(r, x.n) ? `<a href="${url(lang, songPath(r, songOf(r, x.n)))}">${e(x.title)}</a>${subTitle(songOf(r, x.n), lang)}` : e(x.title)}</span><span class="track-time">${x.ms ? mmss(x.ms) : ''}</span></li>`).join('\n        ')}
+        ${r.tracks.map((x) => `<li>${x.preview ? `<button class="preview" data-src="${e(x.preview)}" aria-label="${e(fill(tr.preview, { title: x.title }))}" aria-pressed="false"></button>` : '<span class="preview-none"></span>'}<span class="track-title">${songOf(r, x) ? `<a href="${url(lang, songPath(r, songOf(r, x)))}">${e(x.title)}</a>${subTitle(songOf(r, x), lang)}` : e(x.title)}</span><span class="track-time">${x.ms ? mmss(x.ms) : ''}</span></li>`).join('\n        ')}
       </ol>
       ${lyrics[r.slug] ? `<p class="note">${e(tr.lyricsNote)}</p>` : ''}
       ${hasPreview ? `<p class="note">${e(tr.previewNote)}</p>` : ''}
@@ -328,12 +350,10 @@ ${siblings.length ? `<section class="block"><h2>${e(fill(tr.more, { world: t.wor
     emit(lang, `/music/${r.slug}/`, page({ lang, pathname: `/music/${r.slug}/`, title: `${r.title} (${t.types[r.type]}, ${r.date.slice(0, 4)})`, description: `${blurbs[r.slug]?.[lang] || ''} ${facts}`.trim(), body, ld, ogImage: cover(r) }));
 
     // One lyrics page per song
-    const songs = lyrics[r.slug]?.songs || [];
+    const songs = songsOf(r);
     for (const song of songs) {
       const tl = t.lyrics;
-      const track = r.tracks.find((x) => x.n === song.n);
-      if (!track) continue;
-      const others = ['en', 'zh'];
+      const { track } = song;
       const v = { title: track.title, album: r.title, artist: r.artist, n: song.n, total: r.tracks.length, length: mmss(track.ms || song.ms), date: fmtDate(r.date, lang), writer: cfg.founder };
       const songFacts = fill(isUpcoming(r) ? tl.factsUpcoming : tl.facts, v);
       const at = songs.indexOf(song);
@@ -378,7 +398,7 @@ ${siblings.length ? `<section class="block"><h2>${e(fill(tr.more, { world: t.wor
         inLanguage: 'fr',
         position: song.n,
         image: SITE + cover(r),
-        byArtist: { '@id': `${SITE}/#studio` },
+        byArtist: artistLd(r),
         inAlbum: { '@id': `${SITE}/music/${r.slug}/#album`, '@type': 'MusicAlbum', name: r.title, datePublished: r.date },
         recordingOf: {
           '@type': 'MusicComposition', name: track.title, inLanguage: 'fr', lyricist: writer, composer: writer,
@@ -396,7 +416,8 @@ ${siblings.length ? `<section class="block"><h2>${e(fill(tr.more, { world: t.wor
       const list = videos.filter((v) => v.channel === c.handle);
       return `<section class="block" aria-labelledby="c-${c.handle}">
   <div class="block-head"><div><h2 id="c-${c.handle}">${e(c.name)}</h2><p>${e(t.worlds[c.world].kind)}</p></div><a class="btn" href="${ytUrl(c)}" rel="noopener">${e(t.subscribe)}</a></div>
-  <ul class="videos">${list.map((v) => videoCard(v, lang)).join('')}</ul>
+  <ul class="videos">${list.slice(0, 9).map((v) => videoCard(v, lang)).join('')}</ul>
+  ${list.length > 9 ? `<details class="more"><summary class="btn">${e(fill(t.videos.more, { n: list.length - 9 }))}</summary><ul class="videos">${list.slice(9).map((v) => videoCard(v, lang)).join('')}</ul></details>` : ''}
 </section>`;
     }).join('\n');
     const ld = [crumbs(lang, [[t.home, '/'], [t.videos.title, '/videos/']]), ...videos.slice(0, 12).map((v) => ({ '@type': 'VideoObject', name: v.title, description: v.description || v.title, thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, uploadDate: v.published, embedUrl: `https://www.youtube.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, publisher: { '@id': `${SITE}/#studio` } }))];
@@ -499,7 +520,7 @@ ${WORLDS.map((w) => `- ${tw(w).name}: ${tw(w).kind}. ${tw(w).text}`).join('\n')}
 ${releases.map((r) => `- [${r.title}](${SITE}/music/${r.slug}/): ${T.en.types[r.type].toLowerCase()} by ${r.artist}, ${isUpcoming(r) ? 'to be released' : 'released'} ${r.date}, ${r.tracks.length} track${r.tracks.length === 1 ? '' : 's'}. ${blurbs[r.slug]?.en || ''}`).join('\n')}
 
 ${Object.keys(lyrics).length ? `## Lyrics (French, with English and Chinese translations)
-${releases.filter((r) => lyrics[r.slug]).flatMap((r) => lyrics[r.slug].songs.map((x) => `- [${x.title}](${SITE}${songPath(r, x)})${x.titleEn ? ` (${x.titleEn})` : ''}: track ${x.n} of ${r.title}`)).join('\n')}
+${releases.filter((r) => lyrics[r.slug]).flatMap((r) => songsOf(r).map((x) => `- [${x.title}](${SITE}${songPath(r, x)})${x.titleEn ? ` (${x.titleEn})` : ''}: track ${x.n} of ${r.title}`)).join('\n')}
 
 ` : ''}## YouTube channels
 ${cfg.channels.map((c) => `- [${c.name}](${ytUrl(c)}): ${tw(c.world).kind}`).join('\n')}

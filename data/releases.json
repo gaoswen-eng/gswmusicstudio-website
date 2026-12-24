@@ -78,8 +78,74 @@
     }
   },
   {
+    "slug": "bie-rang-ta-bei-yiwang",
+    "title": "别让她被遗忘",
+    "artist": "Shengwen GAO",
+    "type": "single",
+    "date": "2026-12-18",
+    "genre": "Singer & Songwriter",
+    "world": "songbook",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "别让她被遗忘",
+        "ms": 220000,
+        "preview": null
+      }
+    ],
+    "coverSrc": "https://cdn-images.dzcdn.net/images/cover/50f5638d17a18dc16cefc04f0dce06c1/1000x1000-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/album/1157272201",
+      "spotifyArtist": "https://open.spotify.com/artist/737sR4bqL9zLDIijErjiG0"
+    }
+  },
+  {
+    "slug": "wo-xiang-hui-jia",
+    "title": "我想回家",
+    "artist": "Shengwen GAO",
+    "type": "single",
+    "date": "2026-12-18",
+    "genre": "Singer & Songwriter",
+    "world": "songbook",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "我想回家",
+        "ms": 247000,
+        "preview": null
+      }
+    ],
+    "coverSrc": "https://cdn-images.dzcdn.net/images/cover/232fa7b9413c3c639f32f020e92d1761/1000x1000-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/album/1157334631",
+      "spotifyArtist": "https://open.spotify.com/artist/737sR4bqL9zLDIijErjiG0"
+    }
+  },
+  {
+    "slug": "ni-huang-sha-zi-ma",
+    "title": "你慌啥子嘛",
+    "artist": "Shengwen GAO",
+    "type": "single",
+    "date": "2026-12-18",
+    "genre": "Electro",
+    "world": "songbook",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "你慌啥子嘛",
+        "ms": 254000,
+        "preview": null
+      }
+    ],
+    "coverSrc": "https://cdn-images.dzcdn.net/images/cover/7630ca6f692bc532e1b03ac40abe9814/1000x1000-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/album/1163486392",
+      "spotifyArtist": "https://open.spotify.com/artist/737sR4bqL9zLDIijErjiG0"
+    }
+  },
+  {
     "slug": "ou-es-tu-papa-noel-versions-instrumentales-version-instrumentale",
-    "title": "Où es-tu, Papa Noël ? (Versions instrumentales) [Version instrumentale]",
+    "title": "Où es-tu, Papa Noël ? (Versions instrumentales)",
     "artist": "Helene & Papa",
     "type": "album",
     "date": "2026-12-12",
@@ -151,7 +217,33 @@
     "coverSrc": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/dd/4c/a1dd4c48-53f8-806e-290d-01ee04e2125e/artwork.jpg/600x600bb.jpg",
     "links": {
       "apple": "https://music.apple.com/us/album/o%C3%B9-es-tu-papa-no%C3%ABl-versions-instrumentales-version/6843025789",
-      "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx"
+      "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx",
+      "spotify": "https://open.spotify.com/album/7JeCk6fPm7tfu8pfxuKdBY",
+      "deezer": "https://www.deezer.com/album/1162451032"
+    }
+  },
+  {
+    "slug": "colmar-un-air-de-noel",
+    "title": "Colmar, un air de Noël",
+    "artist": "Shengwen GAO",
+    "type": "single",
+    "date": "2026-12-12",
+    "genre": "Holiday",
+    "copyright": "℗ 2026 GSW Music Studio",
+    "world": "songbook",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Colmar, un air de Noël",
+        "ms": 115960,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/62/43/63624307-fb08-a980-c9e8-7f13ae316ea0/mzaf_1580653576981221667.plus.aac.p.m4a"
+      }
+    ],
+    "coverSrc": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/81/e1/bf81e161-05a4-b1ea-feea-5961a6badb41/artwork.jpg/600x600bb.jpg",
+    "links": {
+      "apple": "https://music.apple.com/us/album/colmar-un-air-de-no%C3%ABl-single/6840749170",
+      "spotifyArtist": "https://open.spotify.com/artist/737sR4bqL9zLDIijErjiG0",
+      "deezer": "https://www.deezer.com/album/1158442311"
     }
   },
   {
@@ -229,7 +321,30 @@
     "links": {
       "apple": "https://music.apple.com/us/album/o%C3%B9-es-tu-papa-no%C3%ABl/6842599988",
       "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx",
-      "deezer": "https://www.deezer.com/album/1161700202"
+      "deezer": "https://www.deezer.com/album/1161700202",
+      "spotify": "https://open.spotify.com/album/2IDxznF9cdqUlakJvUxrCh"
+    }
+  },
+  {
+    "slug": "xiexie-mama-xiexie-baba",
+    "title": "谢谢妈妈，谢谢爸爸",
+    "artist": "Helene & Papa",
+    "type": "single",
+    "date": "2026-12-11",
+    "genre": "Kids",
+    "world": "helene",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "谢谢妈妈，谢谢爸爸",
+        "ms": 133000,
+        "preview": null
+      }
+    ],
+    "coverSrc": "https://cdn-images.dzcdn.net/images/cover/2a8bbb8b91df4112a1a01f9f8557457b/1000x1000-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/album/1157474931",
+      "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx"
     }
   },
   {
@@ -253,7 +368,8 @@
     "links": {
       "apple": "https://music.apple.com/us/album/la-premi%C3%A8re-neige-single/6840419050",
       "spotifyArtist": "https://open.spotify.com/artist/7dPTlqhYKT0icasypC2Pnx",
-      "deezer": "https://www.deezer.com/album/1157870111"
+      "deezer": "https://www.deezer.com/album/1157870111",
+      "spotify": "https://open.spotify.com/album/2KrymhW5X8mvnyRVKlCbhW"
     }
   },
   {

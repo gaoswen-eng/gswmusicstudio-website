@@ -20,6 +20,8 @@ const get = async (url) => {
 };
 const norm = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 const slugify = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// "X (Versions instrumentales) [Version instrumentale]" says the same thing twice.
+const cleanTitle = (s) => s.replace(/ - (Single|EP)$/, '').replace(/(\))\s*\[[^\]]*\]$/, '$1');
 const warn = (m) => console.warn('  ! ' + m);
 
 const releases = new Map(prevReleases.map((r) => [r.slug, r]));
@@ -27,8 +29,12 @@ const upsert = (rel) => {
   const old = releases.get(rel.slug) || {};
   releases.set(rel.slug, { ...old, ...rel, links: { ...old.links, ...rel.links } });
 };
+// The stores can list one release under several artist names or on slightly different days.
+// Same title and either the same artist or a release date within ten days: same release.
+const findSlug = (title, artist, date) => [...releases.values()].find((r) => norm(cleanTitle(r.title)) === norm(title)
+  && (r.artist === artist || Math.abs(new Date(r.date) - new Date(date)) < 10 * 864e5))?.slug;
 const guessWorld = (genre, artist) =>
-  /child|kinder|enfant/i.test(genre || '') ? 'helene' : artist.defaultWorld;
+  /child|kinder|enfant|kids/i.test(genre || '') ? 'helene' : artist.defaultWorld;
 const typeOf = (rawTitle, n) => (/ - Single$/.test(rawTitle) || n === 1 ? 'single' : / - EP$/.test(rawTitle) || n <= 6 ? 'ep' : 'album');
 
 // ---------- Apple Music (iTunes lookup) ----------
@@ -37,15 +43,15 @@ for (const artist of cfg.artists) {
   try {
     const list = await (await get(`https://itunes.apple.com/lookup?id=${artist.appleId}&entity=album&limit=200&country=us`)).json();
     for (const a of list.results.filter((x) => x.wrapperType === 'collection')) {
-      const title = a.collectionName.replace(/ - (Single|EP)$/, '');
-      const slug = slugify(title) || `release-${a.collectionId}`;
+      const title = cleanTitle(a.collectionName);
+      const slug = findSlug(title, artist.name, a.releaseDate) || cfg.slugs?.[title] || slugify(title) || `release-${a.collectionId}`;
       const detail = await (await get(`https://itunes.apple.com/lookup?id=${a.collectionId}&entity=song&country=us`)).json();
       const tracks = detail.results
         .filter((x) => x.wrapperType === 'track')
         .sort((x, y) => x.discNumber - y.discNumber || x.trackNumber - y.trackNumber)
         .map((t, i) => ({ n: i + 1, title: t.trackName, ms: t.trackTimeMillis, preview: t.previewUrl || null }));
       upsert({
-        slug, title, artist: artist.name, type: typeOf(a.collectionName, a.trackCount),
+        slug, title, artist: releases.get(slug)?.artist || artist.name, type: typeOf(a.collectionName, a.trackCount),
         date: a.releaseDate.slice(0, 10), genre: a.primaryGenreName, copyright: a.copyright || null,
         world: releases.get(slug)?.world || guessWorld(a.primaryGenreName, artist),
         tracks, coverSrc: a.artworkUrl100.replace('100x100bb', '600x600bb'),
@@ -96,14 +102,31 @@ for (const s of cfg.deezerOnly || []) {
   } catch (e) { warn(`Deezer album ${s.id} failed: ${e.message}`); }
 }
 try {
+  // New releases are picked up here too: Deezer lists them even when Apple Music does not yet.
   const dz = [];
   for (const artist of cfg.artists) {
     if (!artist.deezerId) continue;
     const d = await (await get(`https://api.deezer.com/artist/${artist.deezerId}/albums?limit=100`)).json();
-    dz.push(...(d.data || []));
+    for (const a of d.data || []) {
+      dz.push(a);
+      const title = cleanTitle(a.title);
+      if (findSlug(title, artist.name, a.release_date)) continue;
+      try {
+        const full = await (await get(`https://api.deezer.com/album/${a.id}`)).json();
+        if (full.error) throw new Error(full.error.message);
+        const genre = full.genres?.data?.[0]?.name || null;
+        const tracks = full.tracks.data.map((t, i) => ({ n: i + 1, title: t.title, ms: t.duration * 1000, preview: null }));
+        upsert({
+          slug: cfg.slugs?.[title] || slugify(title) || `release-${a.id}`, title, artist: artist.name, type: typeOf('', tracks.length),
+          date: a.release_date, genre, world: guessWorld(genre, artist), tracks, coverSrc: full.cover_xl,
+          links: { deezer: a.link, ...(artist.spotifyId && { spotifyArtist: `https://open.spotify.com/artist/${artist.spotifyId}` }) },
+        });
+        console.log(`Deezer: new release ${title}`);
+      } catch (e) { warn(`Deezer album ${a.id} failed: ${e.message}`); }
+    }
   }
   for (const r of releases.values()) {
-    const hit = dz.find((d) => norm(d.title) === norm(r.title));
+    const hit = dz.find((d) => norm(cleanTitle(d.title)) === norm(cleanTitle(r.title)));
     if (hit) upsert({ slug: r.slug, links: { deezer: hit.link } });
   }
   console.log('Deezer ok');

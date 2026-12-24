@@ -26,7 +26,7 @@
     {
       "name": "Shengwen GAO",
       "alsoKnownAs": [],
-      "appleId": null,
+      "appleId": "6840042395",
       "deezerId": "292620931",
       "spotifyId": "737sR4bqL9zLDIijErjiG0",
       "defaultWorld": "songbook"
@@ -38,7 +38,10 @@
     "un-jour-en-suisse-a-day-in-switzerland-kids-bossa-nova-vol-1": "2dUR9OB0TJMgs9tcX27MxY",
     "once-upon-a-time-at-lake-maggiore": "2efr51EAtgfEL54vSmw9YJ",
     "swiss-alpine-terrace-lounge-vol-1-holidays-in-fribourg": "6kTyyurRgodiaLk5VFxIU6",
-    "once-upon-a-time-at-lake-como": "6fvItDsKNgDfdF2RboPGQR"
+    "once-upon-a-time-at-lake-como": "6fvItDsKNgDfdF2RboPGQR",
+    "la-premiere-neige": "2KrymhW5X8mvnyRVKlCbhW",
+    "ou-es-tu-papa-noel": "2IDxznF9cdqUlakJvUxrCh",
+    "ou-es-tu-papa-noel-versions-instrumentales-version-instrumentale": "7JeCk6fPm7tfu8pfxuKdBY"
   },
   "spotifyOnly": [
     {
@@ -84,5 +87,14 @@
     "helene": "Helene & Papa",
     "gentle": "GSW Music Studio",
     "songbook": "Shengwen GAO"
-  }
+  },
+  "slugs": {
+    "谢谢妈妈，谢谢爸爸": "xiexie-mama-xiexie-baba",
+    "别让她被遗忘": "bie-rang-ta-bei-yiwang",
+    "我想回家": "wo-xiang-hui-jia",
+    "你慌啥子嘛": "ni-huang-sha-zi-ma"
+  },
+  "notInHero": [
+    "bie-rang-ta-bei-yiwang"
+  ]
 }

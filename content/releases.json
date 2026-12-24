@@ -1,8 +1,8 @@
 {
   "ou-es-tu-papa-noel": {
-    "en": "Eleven French Christmas songs for children that follow the season from start to finish: decorating the tree, the first snow, the Advent calendar, Saint Nicholas, the Christmas market in Colmar and the long wait for Papa Noël. They are new recordings, with revised lyrics, of the first songs the studio made in December 2024.",
-    "fr": "Onze chansons de Noël en français pour les enfants, qui suivent toute la saison : la décoration du sapin, la première neige, le calendrier de l’Avent, saint Nicolas, le marché de Noël de Colmar et la longue attente du Papa Noël. Ce sont de nouveaux enregistrements, aux paroles retouchées, des toutes premières chansons du studio, écrites en décembre 2024.",
-    "zh": "十一首法语儿童圣诞歌，把整个圣诞季从头唱到尾：装饰圣诞树、第一场雪、降临节日历、圣尼古拉、科尔马的圣诞集市，还有对圣诞老人的漫长等待。这些歌是工作室 2024 年 12 月最早那批作品的重新录制版，歌词也做了修订。"
+    "en": "Ten French Christmas songs for children that follow the season from start to finish: decorating the tree, the first snow, the Advent calendar, Saint Nicholas, the Christmas market in Colmar and the long wait for Papa Noël. They are new recordings, with revised lyrics, of the first songs the studio made in December 2024.",
+    "fr": "Dix chansons de Noël en français pour les enfants, qui suivent toute la saison : la décoration du sapin, la première neige, le calendrier de l’Avent, saint Nicolas, le marché de Noël de Colmar et la longue attente du Papa Noël. Ce sont de nouveaux enregistrements, aux paroles retouchées, des toutes premières chansons du studio, écrites en décembre 2024.",
+    "zh": "十首法语儿童圣诞歌，把整个圣诞季从头唱到尾：装饰圣诞树、第一场雪、降临节日历、圣尼古拉、科尔马的圣诞集市，还有对圣诞老人的漫长等待。这些歌是工作室 2024 年 12 月最早那批作品的重新录制版，歌词也做了修订。"
   },
   "un-jour-en-suisse-a-day-in-switzerland-kids-bossa-nova-vol-1": {
     "en": "Ten bossa nova songs for children that follow one day in Switzerland, from “Bonjour le Soleil!” in the morning to “Le Train des Rêves” at bedtime. Every title is given in French and English.",
@@ -43,5 +43,45 @@
     "en": "Ten Chinese folk songs that look back from middle age: the birch forest of youth, old friends, a first snow, October in Mallorca and a reunion after forty years.",
     "fr": "Dix chansons folk en chinois, un regard en arrière à l’âge mûr : la forêt de bouleaux de la jeunesse, les vieux amis, une première neige, octobre à Majorque et des retrouvailles quarante ans plus tard.",
     "zh": "十首中文民谣，人到中年回头看：年少时的白桦林、老朋友、今年的第一场雪、十月的马约卡，还有四十年后的重逢。"
+  },
+  "berceuses-de-noel-ou-es-tu-papa-noel": {
+    "en": "The ten songs of Où es-tu, Papa Noël ? as slow lullabies, with music box and celesta, for falling asleep on winter nights.",
+    "fr": "Les dix chansons de Où es-tu, Papa Noël ? en berceuses lentes, à la boîte à musique et au célesta, pour s’endormir les nuits d’hiver.",
+    "zh": "把《Où es-tu, Papa Noël ?》的十首歌改成慢慢的摇篮曲，用八音盒和钢片琴伴奏，陪孩子在冬夜里入睡。"
+  },
+  "ou-es-tu-papa-noel-versions-instrumentales-version-instrumentale": {
+    "en": "The ten songs of Où es-tu, Papa Noël ? without vocals. The melodies are played by instruments, so children can sing along at home or at school.",
+    "fr": "Les dix chansons de Où es-tu, Papa Noël ? sans voix. Les mélodies sont jouées par les instruments : les enfants peuvent chanter dessus, à la maison ou à l’école.",
+    "zh": "《Où es-tu, Papa Noël ?》十首歌的纯音乐版，没有人声，旋律由乐器演奏，孩子在家或在学校都可以跟着唱。"
+  },
+  "la-premiere-neige": {
+    "en": "A French Christmas song for children about the first snow of the winter. It is also on the album Où es-tu, Papa Noël ?.",
+    "fr": "Une chanson de Noël pour enfants sur la première neige de l’hiver. Elle figure aussi sur l’album Où es-tu, Papa Noël ?.",
+    "zh": "一首关于冬天第一场雪的法语儿童圣诞歌，也收录在专辑《Où es-tu, Papa Noël ?》里。"
+  },
+  "xiexie-mama-xiexie-baba": {
+    "en": "“Thank You, Mom and Dad”: a daughter’s thank-you card in song, sung in Chinese. Mom is there every day, Dad calls from far away every evening.",
+    "fr": "« Merci maman, merci papa » : une carte de remerciement d’une fille à ses parents, chantée en chinois. Maman est là chaque jour, papa appelle de loin chaque soir.",
+    "zh": "女儿写给爸爸妈妈的一张感谢卡：妈妈每天陪在身边，爸爸在很远的地方上班，每晚睡前打来视频电话。"
+  },
+  "wo-xiang-hui-jia": {
+    "en": "“I Want to Go Home”: an anti-war folk song in Chinese, sung through the eyes of a soldier who only wants to go home.",
+    "fr": "« Je veux rentrer chez moi » : une chanson folk contre la guerre, en chinois, à travers les yeux d’un soldat qui veut seulement rentrer chez lui.",
+    "zh": "一首反战民谣，唱的是一个只想回家的士兵。不分哪一边，愿每一个在外的人都能平安回家。"
+  },
+  "bie-rang-ta-bei-yiwang": {
+    "en": "“Don’t Let Her Be Forgotten”: a song in Chinese for the chained woman of Xuzhou, and for every woman who was trafficked and silenced.",
+    "fr": "« Ne la laissez pas être oubliée » : une chanson en chinois pour la femme enchaînée de Xuzhou, et pour toutes les femmes victimes de traite et réduites au silence.",
+    "zh": "为徐州那位被铁链锁住的女人，也为每一个被拐卖、被沉默的女人而写。别让她被遗忘。"
+  },
+  "ni-huang-sha-zi-ma": {
+    "en": "“What Are You Panicking For”: a song in Chinese about a middle-aged man whose heart jumps every time the phone rings, and who tells his family he is fine.",
+    "fr": "« Pourquoi tu paniques ? » : une chanson en chinois sur un homme d’âge mûr dont le cœur s’emballe à chaque sonnerie, et qui dit à sa famille que tout va bien.",
+    "zh": "嘴上说没慌，手机一响心跳半天。写给把车停在楼下、多坐十分钟才上楼的中年人。"
+  },
+  "colmar-un-air-de-noel": {
+    "en": "A Christmas waltz in French for Colmar and the villages of Alsace.",
+    "fr": "Une valse de Noël pour Colmar et les villages d’Alsace.",
+    "zh": "写给科尔马和阿尔萨斯小镇的法语圣诞华尔兹。"
   }
 }

@@ -12,7 +12,7 @@
     "metaDescription": "GSW Music Studio is an independent music studio in Switzerland. French children's songs for Hélène, European lounge music as The Gentle Memories, and songs in French and Chinese.",
     "hero": {
       "title": "Songs for a little girl, and music for long European afternoons.",
-      "lede": "GSW Music Studio is one father's home studio in Switzerland. It publishes French children's songs written for his daughter Hélène, and lounge albums about lakes, terraces and winters in Europe.",
+      "lede": "GSW Music Studio is one father's home studio in Switzerland. It publishes children's songs written for his daughter Hélène, lounge albums about lakes, terraces and winters in Europe, and songs in Chinese about home and family.",
       "ctaMusic": "Browse all the music",
       "ctaVideos": "Watch the videos"
     },
@@ -85,7 +85,8 @@
     },
     "videos": {
       "title": "Videos",
-      "intro": "Music videos, mini musicals and long listening sessions from the studio's three YouTube channels. New uploads appear here automatically."
+      "intro": "Music videos, mini musicals and long listening sessions from the studio's three YouTube channels. New uploads appear here automatically.",
+      "more": "Show {n} more videos"
     },
     "about": {
       "title": "About the studio",
@@ -243,7 +244,7 @@
     "metaDescription": "GSW Music Studio est un studio de musique indépendant en Suisse : chansons pour enfants en français pour Hélène, musique lounge européenne avec The Gentle Memories, et chansons en français et en chinois.",
     "hero": {
       "title": "Des chansons pour une petite fille, et de la musique pour les longs après-midi d'Europe.",
-      "lede": "GSW Music Studio, c'est le studio maison d'un papa en Suisse. Il publie des chansons en français écrites pour sa fille Hélène, et des albums lounge sur les lacs, les terrasses et les hivers d'Europe.",
+      "lede": "GSW Music Studio, c'est le studio maison d'un papa en Suisse. Il publie des chansons pour enfants écrites pour sa fille Hélène, des albums lounge sur les lacs, les terrasses et les hivers d'Europe, et des chansons en chinois sur la maison et la famille.",
       "ctaMusic": "Parcourir toute la musique",
       "ctaVideos": "Regarder les vidéos"
     },
@@ -316,7 +317,8 @@
     },
     "videos": {
       "title": "Vidéos",
-      "intro": "Clips, mini comédies musicales et longues sessions d'écoute des trois chaînes YouTube du studio. Les nouvelles vidéos apparaissent ici automatiquement."
+      "intro": "Clips, mini comédies musicales et longues sessions d'écoute des trois chaînes YouTube du studio. Les nouvelles vidéos apparaissent ici automatiquement.",
+      "more": "Voir {n} autres vidéos"
     },
     "about": {
       "title": "À propos du studio",
@@ -474,7 +476,7 @@
     "metaDescription": "GSW Music Studio 是位于瑞士的独立音乐工作室：为女儿 Hélène 写的法语儿歌、The Gentle Memories 欧洲休闲音乐，以及法语和中文歌曲。",
     "hero": {
       "title": "给一个小女孩的歌，和给欧洲漫长午后的音乐。",
-      "lede": "GSW Music Studio 是一位爸爸在瑞士家中的工作室。这里发行他为女儿 Hélène 写的法语儿歌，也发行关于欧洲湖泊、露台与冬天的休闲音乐专辑。",
+      "lede": "GSW Music Studio 是一位爸爸在瑞士家中的工作室。这里发行他为女儿 Hélène 写的儿歌、关于欧洲湖泊、露台与冬天的休闲音乐，也有写家乡和家人的中文歌。",
       "ctaMusic": "浏览全部音乐",
       "ctaVideos": "观看视频"
     },
@@ -547,7 +549,8 @@
     },
     "videos": {
       "title": "视频",
-      "intro": "工作室三个 YouTube 频道的音乐视频、迷你音乐剧和长时间聆听合集。新视频会自动出现在这里。"
+      "intro": "工作室三个 YouTube 频道的音乐视频、迷你音乐剧和长时间聆听合集。新视频会自动出现在这里。",
+      "more": "再看 {n} 个视频"
     },
     "about": {
       "title": "关于工作室",

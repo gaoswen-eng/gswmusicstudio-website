@@ -2,3 +2,5 @@ dist/
 node_modules/
 .DS_Store
 发行准备/
+drafts/
+定制工具/

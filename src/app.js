@@ -3,13 +3,14 @@ const audio = new Audio();
 let current = null;
 const stop = () => { if (current) current.setAttribute('aria-pressed', 'false'); current = null; };
 audio.addEventListener('ended', stop);
+audio.addEventListener('error', stop);
 document.addEventListener('click', (ev) => {
   const btn = ev.target.closest('.preview');
   if (btn) {
     if (current === btn) { audio.pause(); stop(); return; }
     stop();
     audio.src = btn.dataset.src;
-    audio.play();
+    audio.play().catch(() => { if (current === btn) stop(); });
     current = btn;
     btn.setAttribute('aria-pressed', 'true');
     return;
